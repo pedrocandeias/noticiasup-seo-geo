@@ -1,0 +1,1196 @@
+# Translation template for Notícias U.Porto SEO + GEO.
+# Distributed under the same GPL-2.0-or-later license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notícias U.Porto SEO + GEO 1.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 12:14+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: includes/geo-analysis.php:207
+#, php-format
+msgid "%1$d dados para %2$d recomendados"
+msgstr ""
+
+#: includes/geo-analysis.php:364
+#, php-format
+msgid "%1$d de %2$d com texto alternativo"
+msgstr ""
+
+#: includes/geo-analysis.php:151
+#, php-format
+msgid "%1$d de %2$d recomendados"
+msgstr ""
+
+#: includes/analysis.php:42 includes/analysis.php:44
+#, php-format, python-format
+msgid "%d characters"
+msgstr ""
+
+#: includes/geo-analysis.php:246
+#, php-format, python-format
+msgid "%d ligação externa"
+msgid_plural "%d ligações externas"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/geo-analysis.php:131
+#, php-format, python-format
+msgid "%d palavra"
+msgid_plural "%d palavras"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/geo-analysis.php:170
+#, php-format, python-format
+msgid "%d pergunta"
+msgid_plural "%d perguntas"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:58
+#, php-format, python-format
+msgid ""
+"%s currently owns search titles, metadata, schema and sitemaps. SEO + GEO analysis remains "
+"available. Saved Facebook/shared and X overrides here are also applied to Yoast social cards. "
+"Other SEO plugins retain their own social output."
+msgstr ""
+
+#: includes/admin.php:228
+msgid "(no title)"
+msgstr ""
+
+#: includes/admin.php:221
+msgid "12 editorial checks"
+msgstr ""
+
+#: includes/admin.php:231
+msgid ""
+"80–100: good · 55–79: needs work · 0–54: priorities to address. These are editorial heuristics, "
+"not ranking predictions."
+msgstr ""
+
+#: includes/geo-analysis.php:275
+msgid ""
+"A instituição e as pessoas estão nomeadas por extenso — o excerto continua a fazer sentido fora "
+"da página."
+msgstr ""
+
+#: includes/admin.php:278
+msgid "AI visibility results"
+msgstr ""
+
+#: includes/admin.php:278
+msgid "AI visibility tracker"
+msgstr ""
+
+#: includes/geo-analysis.php:212
+msgid ""
+"Acrescente números, percentagens, datas e valores concretos. Uma frase com um dado verificável é "
+"muito mais citável do que uma afirmação genérica."
+msgstr ""
+
+#: includes/importer.php:147
+msgid "Administrator permission is required."
+msgstr ""
+
+#: includes/admin.php:68
+msgid "Advanced"
+msgstr ""
+
+#: includes/analysis.php:42
+msgid "Aim for a descriptive title of about 30–65 characters. Search results may display it differently."
+msgstr ""
+
+#: includes/geo-analysis.php:339
+msgid ""
+"Ajuste o título para 35–75 caracteres e o resumo para 60–250. Fora destas margens são cortados na"
+" indexação."
+msgstr ""
+
+#: includes/geo-analysis.php:319
+msgid "Algumas frases longas de mais. Parta-as: uma ideia por frase sobrevive melhor à extracção."
+msgstr ""
+
+#: includes/importer.php:153
+msgid "Another import request is running. Try resuming shortly."
+msgstr ""
+
+#: includes/admin.php:79
+msgid "Answer summary"
+msgstr ""
+
+#: includes/admin.php:224
+msgid "Article"
+msgstr ""
+
+#: includes/admin.php:224
+msgid "Article health"
+msgstr ""
+
+#: includes/frontend.php:158
+msgid "Article summary"
+msgstr ""
+
+#: includes/importer.php:196
+msgid "Articles checked"
+msgstr ""
+
+#: includes/importer.php:198
+msgid "Articles without edit permission"
+msgstr ""
+
+#: includes/geo-analysis.php:148 includes/geo-analysis.php:291
+msgid "Artigo curto"
+msgstr ""
+
+#: includes/geo-analysis.php:291
+msgid "Artigo curto — não precisa de listas."
+msgstr ""
+
+#: includes/geo-analysis.php:148
+msgid "Artigo curto — não precisa de subtítulos para ser fragmentado."
+msgstr ""
+
+#: includes/admin.php:104
+msgid "Ask crawlers not to follow links on this article"
+msgstr ""
+
+#: includes/geo-analysis.php:227
+msgid "Atribuição sem citação"
+msgstr ""
+
+#: includes/admin.php:108
+msgid "Automatic"
+msgstr ""
+
+#: includes/admin.php:82
+msgid ""
+"Blank network fields use these defaults, then the SEO title, description, featured image and "
+"keywords. Save or update the article to keep your changes."
+msgstr ""
+
+#: includes/geo-analysis.php:154
+msgid "Boa segmentação: cada secção pode ser recuperada isoladamente."
+msgstr ""
+
+#: includes/geo-analysis.php:37
+msgid "Bom"
+msgstr ""
+
+#: includes/analysis.php:50
+msgid "Break longer articles into useful H2/H3 sections."
+msgstr ""
+
+#: includes/admin.php:48
+msgid "CPC (USD)"
+msgstr ""
+
+#: includes/admin.php:43
+msgid "Cached result (up to 5 minutes old)."
+msgstr ""
+
+#: includes/admin.php:103 includes/importer.php:188
+msgid "Canonical URL"
+msgstr ""
+
+#: includes/admin.php:125
+msgid "Choose image"
+msgstr ""
+
+#: includes/admin.php:44
+msgid "Choose social image"
+msgstr ""
+
+#: includes/analysis.php:45
+msgid "Choose the main phrase that describes the reader’s search intent."
+msgstr ""
+
+#: includes/geo-analysis.php:224
+msgid "Citação sem atribuição"
+msgstr ""
+
+#: includes/geo-analysis.php:446
+msgid "Citações atribuídas"
+msgstr ""
+
+#: includes/admin.php:125
+msgid "Clear override"
+msgstr ""
+
+#: includes/admin.php:204
+msgid "Clearer stories. Better discovery."
+msgstr ""
+
+#: includes/geo-analysis.php:221
+msgid "Com citação atribuída"
+msgstr ""
+
+#: includes/geo-analysis.php:288
+msgid "Com lista ou tabela"
+msgstr ""
+
+#: includes/admin.php:73
+msgid ""
+"Comma-separated topics for article structured data and social publishing defaults. The focus "
+"keyphrase above controls SEO analysis."
+msgstr ""
+
+#: includes/admin.php:86
+msgid ""
+"Comma-separated topics or hashtags for publishing. These are not added as search-engine meta "
+"keywords."
+msgstr ""
+
+#: includes/importer.php:165
+msgid "Complete a preview before starting the import."
+msgstr ""
+
+#: includes/admin.php:169
+msgid "Content is too large to analyze."
+msgstr ""
+
+#: includes/analysis.php:50
+msgid "Content structure"
+msgstr ""
+
+#: includes/geo-analysis.php:293
+msgid ""
+"Converta uma enumeração do texto (requisitos, datas, passos) numa lista. É o formato mais fácil "
+"de extrair correctamente."
+msgstr ""
+
+#: includes/admin.php:101
+msgid "Copy publishing details"
+msgstr ""
+
+#: includes/importer.php:205
+msgid ""
+"Copy saved titles, descriptions, focus keyphrases, canonical URLs, explicit indexing/follow "
+"flags, Open Graph and Twitter/X fields and supported article schema types into SEO + GEO. Works "
+"with Yoast active or inactive."
+msgstr ""
+
+#: includes/importer.php:194
+msgid "Copying Yoast metadata…"
+msgstr ""
+
+#: includes/importer.php:115
+#, php-format, python-format
+msgid "Could not copy metadata for article %d. Resume to retry; existing values remain protected."
+msgstr ""
+
+#: includes/openseo.php:67
+msgid "Could not reach OpenSEO. Check the endpoint and server network access."
+msgstr ""
+
+#: includes/importer.php:83
+msgid "Could not read the next import batch. Try resuming."
+msgstr ""
+
+#: includes/importer.php:89
+msgid "Could not save import progress. Try resuming."
+msgstr ""
+
+#: includes/importer.php:158
+msgid "Could not start the preview."
+msgstr ""
+
+#: includes/admin.php:222
+msgid "Credentials saved"
+msgstr ""
+
+#: includes/geo-analysis.php:221
+msgid "Declarações citadas e atribuídas — dá ao modelo uma fonte a nomear."
+msgstr ""
+
+#: includes/geo-analysis.php:441
+msgid "Densidade de dados concretos"
+msgstr ""
+
+#: includes/geo-analysis.php:210
+msgid "Densidade de dados concretos suficiente — números e datas são o que os modelos citam textualmente."
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Description"
+msgstr ""
+
+#: includes/analysis.php:49
+msgid "Descriptive URL"
+msgstr ""
+
+#: includes/admin.php:48
+msgid "Difficulty"
+msgstr ""
+
+#: includes/admin.php:231
+msgid "Discovery"
+msgstr ""
+
+#: includes/geo-analysis.php:156
+#, php-format, python-format
+msgid ""
+"Divida o texto com subtítulos H2. Para este comprimento, aponte a %d. Cada secção passa a ser um "
+"bloco recuperável."
+msgstr ""
+
+#: includes/frontend.php:158
+msgid "Em resumo"
+msgstr ""
+
+#: includes/openseo.php:20
+msgid "Enter a seed of 1–200 characters and acknowledge that research uses OpenSEO credits."
+msgstr ""
+
+#: includes/geo-analysis.php:456
+msgid "Entidades identificadas"
+msgstr ""
+
+#: includes/geo-analysis.php:283
+msgid "Entidades por identificar"
+msgstr ""
+
+#: includes/geo-analysis.php:278
+msgid ""
+"Escreva \"Universidade do Porto\" por extenso pelo menos uma vez. Um bloco citado sem a "
+"instituição perde a origem."
+msgstr ""
+
+#: includes/geo-analysis.php:128
+msgid ""
+"Escreva um primeiro parágrafo que responda à pergunta do título em 25 a 65 palavras. É o bloco "
+"que os motores generativos citam."
+msgstr ""
+
+#: includes/geo-analysis.php:426
+msgid "Estrutura em secções"
+msgstr ""
+
+#: includes/admin.php:104
+msgid "Exclude this article from search indexing and the sitemap"
+msgstr ""
+
+#: includes/importer.php:206
+msgid ""
+"Existing SEO + GEO fields are always protected, including intentionally empty values. Yoast data "
+"is never deleted. Preview and import run locally in batches of 20 and can be paused or resumed."
+msgstr ""
+
+#: includes/importer.php:197
+msgid "Existing fields protected"
+msgstr ""
+
+#: includes/admin.php:91
+msgid ""
+"Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X"
+" has separate card tags. The remaining profiles are publishing details to copy into each network;"
+" they do not change that network automatically. YouTube details apply to a video only when "
+"entered during publishing."
+msgstr ""
+
+#: includes/geo-analysis.php:278
+msgid "Falta a instituição"
+msgstr ""
+
+#: includes/geo-analysis.php:281
+msgid "Falta nome de pessoa"
+msgstr ""
+
+#: includes/importer.php:196
+msgid "Fields copied"
+msgstr ""
+
+#: includes/importer.php:196
+msgid "Fields eligible"
+msgstr ""
+
+#: includes/importer.php:197
+msgid "Fields needing review"
+msgstr ""
+
+#: includes/importer.php:210
+msgid "First 20 fields to review (article ID, field and reason)"
+msgstr ""
+
+#: includes/admin.php:72 includes/analysis.php:45 includes/importer.php:187
+msgid "Focus keyphrase"
+msgstr ""
+
+#: includes/geo-analysis.php:451
+msgid "Fontes externas ligadas"
+msgstr ""
+
+#: includes/geo-analysis.php:248
+msgid "Fontes externas ligadas — reforça a verificabilidade que os motores generativos privilegiam."
+msgstr ""
+
+#: includes/admin.php:177 includes/admin.php:193
+msgid "Forbidden."
+msgstr ""
+
+#: includes/geo-analysis.php:42
+msgid "Fraco"
+msgstr ""
+
+#: includes/geo-analysis.php:466
+msgid "Frases auto-contidas"
+msgstr ""
+
+#: includes/geo-analysis.php:316
+msgid "Frases auto-contidas — cada uma pode ser citada por si."
+msgstr ""
+
+#: includes/geo-analysis.php:321
+msgid ""
+"Frases longas e encadeadas. Reduza para uma média de 20 palavras — frases curtas são citadas "
+"inteiras, as longas são truncadas."
+msgstr ""
+
+#: includes/geo-analysis.php:227
+msgid ""
+"Há atribuição mas nenhuma citação directa. Uma frase entre aspas, com nome e cargo, é material "
+"citável."
+msgstr ""
+
+#: includes/geo-analysis.php:224
+msgid ""
+"Há citações, mas sem verbo de atribuição próximo. Escreva quem disse o quê (\"explica X, da "
+"Faculdade Y\")."
+msgstr ""
+
+#: includes/geo-analysis.php:196
+msgid ""
+"Há uma secção acima de 250 palavras. Parta-a em duas — blocos longos são recuperados truncados e "
+"perdem o contexto."
+msgstr ""
+
+#: includes/admin.php:281
+msgid "I understand this research uses my OpenSEO / DataForSEO credits."
+msgstr ""
+
+#: includes/geo-analysis.php:281
+msgid "Identifique as pessoas com nome completo e cargo, em vez de \"o investigador\" ou \"a equipa\"."
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Image URL"
+msgstr ""
+
+#: includes/analysis.php:53
+msgid "Image descriptions"
+msgstr ""
+
+#: includes/importer.php:194
+msgid "Import complete. Yoast data and existing SEO + GEO fields were preserved."
+msgstr ""
+
+#: includes/admin.php:205
+msgid "Import from Yoast"
+msgstr ""
+
+#: includes/importer.php:204
+msgid "Import from Yoast SEO"
+msgstr ""
+
+#: includes/importer.php:209
+msgid "Import missing fields"
+msgstr ""
+
+#: includes/geo-analysis.php:229
+msgid "Inclua pelo menos uma declaração entre aspas com o nome e o cargo de quem a fez."
+msgstr ""
+
+#: includes/analysis.php:47
+msgid "Include the keyphrase naturally in the description."
+msgstr ""
+
+#: includes/geo-analysis.php:275
+msgid "Instituição e pessoas nomeadas"
+msgstr ""
+
+#: includes/admin.php:48
+msgid "Intent"
+msgstr ""
+
+#: includes/analysis.php:51
+msgid "Internal links"
+msgstr ""
+
+#: includes/analysis.php:48
+msgid "Introduce the subject clearly in the first 100 words."
+msgstr ""
+
+#: includes/admin.php:167
+msgid "Invalid input."
+msgstr ""
+
+#: includes/analysis.php:47
+msgid "Keyphrase in description"
+msgstr ""
+
+#: includes/analysis.php:48
+msgid "Keyphrase in introduction"
+msgstr ""
+
+#: includes/analysis.php:46
+msgid "Keyphrase in title"
+msgstr ""
+
+#: includes/admin.php:48
+msgid "Keyword"
+msgstr ""
+
+#: includes/admin.php:281
+msgid "Keyword research"
+msgstr ""
+
+#: includes/admin.php:73
+msgid "Keywords"
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Keywords / tags"
+msgstr ""
+
+#: includes/geo-analysis.php:140
+msgid "Lead curto de mais para responder sozinho. Acrescente o quê, quem e quando em 25–65 palavras."
+msgstr ""
+
+#: includes/geo-analysis.php:137
+msgid ""
+"Lead um pouco longo. Corte para 25–65 palavras — o excerto citado tem de caber inteiro na "
+"resposta gerada."
+msgstr ""
+
+#: includes/admin.php:74
+#, php-format, python-format
+msgid "Leave blank for the title template. Supports %%title%%, %%sitename%% and %%sep%%."
+msgstr ""
+
+#: includes/admin.php:266
+msgid ""
+"Leave blank to keep the saved key. You can instead define NUPSG_OPENSEO_API_KEY in wp-config.php."
+" Keys are never sent to the browser. Changing the endpoint clears the stored key."
+msgstr ""
+
+#: includes/admin.php:103
+msgid "Leave blank to use the WordPress canonical URL."
+msgstr ""
+
+#: includes/admin.php:75
+msgid "Leave blank to use the excerpt or article introduction."
+msgstr ""
+
+#: includes/admin.php:85
+msgid "Leave blank to use the featured image."
+msgstr ""
+
+#: includes/geo-analysis.php:253
+msgid ""
+"Ligue às fontes originais (estudo, comunicado, página oficial). Sem elas o artigo é uma afirmação"
+" isolada."
+msgstr ""
+
+#: includes/importer.php:188
+msgid "Link following"
+msgstr ""
+
+#: includes/analysis.php:51
+msgid "Link to relevant coverage elsewhere on this site."
+msgstr ""
+
+#: includes/geo-analysis.php:461
+msgid "Listas ou tabelas"
+msgstr ""
+
+#: includes/geo-analysis.php:288
+msgid "Listas ou tabelas presentes — formatos que os modelos extraem quase sem perdas."
+msgstr ""
+
+#: includes/admin.php:268
+msgid ""
+"Lists up to 100 public, indexable articles. This experimental format does not guarantee AI "
+"indexing or citations."
+msgstr ""
+
+#: includes/admin.php:66
+msgid "Local editorial checks. Scores are guidance, not measured rankings or AI citations."
+msgstr ""
+
+#: includes/admin.php:220
+msgid "Managed by this plugin"
+msgstr ""
+
+#: includes/admin.php:75 includes/analysis.php:44 includes/importer.php:187
+msgid "Meta description"
+msgstr ""
+
+#: includes/admin.php:48
+msgid "Monthly volume"
+msgstr ""
+
+#: includes/admin.php:133
+msgid "Needs attention"
+msgstr ""
+
+#: includes/admin.php:133
+msgid "Needs improvement"
+msgstr ""
+
+#: includes/admin.php:87
+msgid "Network"
+msgstr ""
+
+#: includes/admin.php:230
+msgid "No articles yet."
+msgstr ""
+
+#: includes/geo-analysis.php:283
+msgid "Nomeie a instituição por extenso e as pessoas com nome completo e cargo."
+msgstr ""
+
+#: includes/admin.php:146
+msgid "Not analyzed"
+msgstr ""
+
+#: includes/importer.php:207
+msgid ""
+"Not included: global and post-type settings, taxonomy metadata, redirects, primary categories, "
+"advanced robots rules, and Yoast scores. Yoast remains active until you deactivate it yourself."
+msgstr ""
+
+#: includes/geo-analysis.php:134
+msgid ""
+"O lead responde de forma auto-suficiente. Confirme que faz sentido lido isoladamente, sem o "
+"título."
+msgstr ""
+
+#: includes/admin.php:257
+msgid "OpenSEO API key"
+msgstr ""
+
+#: includes/admin.php:255
+msgid "OpenSEO MCP endpoint"
+msgstr ""
+
+#: includes/admin.php:256
+msgid "OpenSEO project ID"
+msgstr ""
+
+#: includes/openseo.php:93
+msgid "OpenSEO protocol error."
+msgstr ""
+
+#: includes/openseo.php:61
+msgid "OpenSEO requires an HTTPS endpoint."
+msgstr ""
+
+#: includes/openseo.php:70
+#, php-format, python-format
+msgid "OpenSEO returned HTTP %d. Check the endpoint, API key, account access or rate limits."
+msgstr ""
+
+#: includes/openseo.php:42
+msgid "OpenSEO returned a tool error."
+msgstr ""
+
+#: includes/openseo.php:97
+msgid "OpenSEO returned an invalid, incomplete or oversized MCP response."
+msgstr ""
+
+#: includes/admin.php:79
+msgid ""
+"Optional factual summary, shown to readers above the article as “Em resumo” and included in "
+"article structured data. It is not generated automatically."
+msgstr ""
+
+#: includes/admin.php:222
+msgid "Optional research"
+msgstr ""
+
+#: includes/admin.php:253
+msgid "Output structured data (JSON-LD)"
+msgstr ""
+
+#: includes/admin.php:205
+msgid "Overview"
+msgstr ""
+
+#: includes/admin.php:133
+msgid "Passed"
+msgstr ""
+
+#: includes/importer.php:209
+msgid "Pause"
+msgstr ""
+
+#: includes/importer.php:195
+msgid "Paused. You can resume here, even after reloading the page."
+msgstr ""
+
+#: includes/admin.php:87
+msgid "Per-network details"
+msgstr ""
+
+#: includes/admin.php:221
+msgid "Portuguese model from noticiasupv3"
+msgstr ""
+
+#: includes/geo-analysis.php:337
+msgid ""
+"Preencha o resumo/subtítulo (60–250 caracteres). É o texto que resume o artigo quando ele é "
+"indexado fora da página."
+msgstr ""
+
+#: includes/geo-analysis.php:368
+msgid "Preencha o texto alternativo das imagens. Sem ele, a imagem é invisível para o motor."
+msgstr ""
+
+#: includes/importer.php:209
+msgid "Preview Yoast import"
+msgstr ""
+
+#: includes/importer.php:193
+msgid "Preview complete. Review the counts, then import when ready."
+msgstr ""
+
+#: includes/importer.php:193
+msgid "Previewing Yoast data…"
+msgstr ""
+
+#: includes/admin.php:254
+msgid "Publish optional llms.txt article index"
+msgstr ""
+
+#: includes/admin.php:249
+msgid "Publisher logo URL"
+msgstr ""
+
+#: includes/admin.php:248
+msgid "Publisher name"
+msgstr ""
+
+#: includes/admin.php:46
+msgid "Publishing details copied."
+msgstr ""
+
+#: includes/admin.php:101
+msgid "Publishing details · includes defaults"
+msgstr ""
+
+#: includes/geo-analysis.php:40
+msgid "Razoável"
+msgstr ""
+
+#: includes/frontend.php:185
+msgid "Recent articles"
+msgstr ""
+
+#: includes/geo-analysis.php:142
+msgid ""
+"Reescreva o lead: 25 a 65 palavras que respondam directamente ao título, sem depender do resto do"
+" artigo."
+msgstr ""
+
+#: includes/geo-analysis.php:177
+msgid ""
+"Reformule um subtítulo como pergunta (\"Quem pode candidatar-se?\", \"Quando arranca?\"). Os "
+"motores generativos comparam a pergunta do utilizador com estes subtítulos."
+msgstr ""
+
+#: includes/admin.php:111
+msgid "Refresh analysis"
+msgstr ""
+
+#: includes/admin.php:266
+msgid "Remove stored key"
+msgstr ""
+
+#: includes/admin.php:38
+msgid "Request failed. Please try again."
+msgstr ""
+
+#: includes/admin.php:277
+msgid "Research behind your stories"
+msgstr ""
+
+#: includes/admin.php:281
+msgid "Research keyword"
+msgstr ""
+
+#: includes/geo-analysis.php:421
+msgid "Resposta directa no lead"
+msgstr ""
+
+#: includes/importer.php:209
+msgid "Resume"
+msgstr ""
+
+#: includes/admin.php:67
+msgid "SEO and GEO"
+msgstr ""
+
+#: includes/admin.php:277
+msgid ""
+"SEO and GEO analysis work entirely within WordPress, without an OpenSEO instance or API key. This"
+" optional research connector uses a separate hosted or self-hosted OpenSEO instance configured in"
+" Settings. Requests run only when you click a button. Article bodies are never sent. Project "
+"market and language settings apply."
+msgstr ""
+
+#: includes/admin.php:222
+msgid "SEO and GEO work without this connection"
+msgstr ""
+
+#: includes/admin.php:74 includes/importer.php:187
+msgid "SEO title"
+msgstr ""
+
+#: includes/analysis.php:42
+msgid "SEO title length"
+msgstr ""
+
+#: includes/openseo.php:9
+msgid "Save an OpenSEO API key in Settings first."
+msgstr ""
+
+#: includes/admin.php:278
+msgid "Saved keywords"
+msgstr ""
+
+#: includes/admin.php:224
+msgid "Scan all articles"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Scan complete. Reload to see updated scores."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Scan stopped. You can resume it."
+msgstr ""
+
+#: includes/importer.php:200
+msgid "Schema type has no matching plugin field."
+msgstr ""
+
+#: includes/admin.php:68
+msgid "Search"
+msgstr ""
+
+#: includes/admin.php:246
+msgid "Search appearance"
+msgstr ""
+
+#: includes/admin.php:220
+msgid "Search essentials"
+msgstr ""
+
+#: includes/importer.php:188
+msgid "Search indexing"
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Search indexing is disabled in WordPress Reading settings. llms.txt is also disabled."
+msgstr ""
+
+#: noticiasup-seo-geo.php:4
+msgid ""
+"Search metadata, editorial SEO and GEO analysis, structured data and OpenSEO research for "
+"Notícias U.Porto."
+msgstr ""
+
+#: includes/admin.php:76
+msgid "Search preview · approximate"
+msgstr ""
+
+#: includes/geo-analysis.php:198
+msgid "Secção muito longa. Divida em blocos de 150–250 palavras, cada um com o seu subtítulo."
+msgstr ""
+
+#: includes/geo-analysis.php:436
+msgid "Secções de tamanho extraível"
+msgstr ""
+
+#: includes/admin.php:281
+msgid "Seed keyword"
+msgstr ""
+
+#: includes/openseo.php:11
+msgid "Select a project ID in Settings first. Test the connection to list projects."
+msgstr ""
+
+#: includes/admin.php:47
+msgid "Select and copy the publishing details below."
+msgstr ""
+
+#: includes/admin.php:125
+msgid "Selected social image"
+msgstr ""
+
+#: includes/geo-analysis.php:229
+msgid "Sem citações"
+msgstr ""
+
+#: includes/geo-analysis.php:524
+msgid "Sem conteúdo"
+msgstr ""
+
+#: includes/geo-analysis.php:361
+msgid "Sem imagens"
+msgstr ""
+
+#: includes/geo-analysis.php:361
+msgid "Sem imagens — nada a descrever."
+msgstr ""
+
+#: includes/geo-analysis.php:128
+msgid "Sem lead"
+msgstr ""
+
+#: includes/geo-analysis.php:293
+msgid "Sem lista"
+msgstr ""
+
+#: includes/geo-analysis.php:182
+msgid "Sem secções identificáveis."
+msgstr ""
+
+#: includes/geo-analysis.php:161
+msgid "Sem subtítulos"
+msgstr ""
+
+#: includes/geo-analysis.php:161
+msgid "Sem subtítulos. Comece por criar secções e formule pelo menos uma como pergunta."
+msgstr ""
+
+#: includes/geo-analysis.php:300
+msgid "Sem texto para analisar."
+msgstr ""
+
+#: includes/admin.php:205
+msgid "Settings"
+msgstr ""
+
+#: includes/admin.php:82
+msgid "Shared defaults"
+msgstr ""
+
+#: includes/admin.php:250
+msgid "Site description"
+msgstr ""
+
+#: includes/admin.php:68
+msgid "Social"
+msgstr ""
+
+#: includes/admin.php:84 includes/importer.php:189
+msgid "Social description"
+msgstr ""
+
+#: includes/admin.php:85 includes/importer.php:189
+msgid "Social image URL"
+msgstr ""
+
+#: includes/admin.php:86
+msgid "Social keywords"
+msgstr ""
+
+#: includes/admin.php:83 includes/importer.php:189
+msgid "Social title"
+msgstr ""
+
+#: includes/admin.php:224
+msgid "Status"
+msgstr ""
+
+#: includes/admin.php:224
+msgid "Stop scan"
+msgstr ""
+
+#: includes/admin.php:107 includes/importer.php:191
+msgid "Structured data type"
+msgstr ""
+
+#: includes/geo-analysis.php:431
+msgid "Subtítulos em forma de pergunta"
+msgstr ""
+
+#: includes/importer.php:208
+msgid ""
+"Supported title variables remain dynamic. Other templates are resolved to a text snapshot when "
+"Yoast is available; unresolved fields are skipped and reported. Counts can change if articles are"
+" edited between preview and import. New articles created after preview starts need another run."
+msgstr ""
+
+#: includes/geo-analysis.php:251
+msgid "Só uma fonte externa. Ligue também ao documento, estudo ou página oficial que sustenta os dados."
+msgstr ""
+
+#: includes/importer.php:201
+msgid "Template could not be resolved. Enable Yoast for a new preview or edit this field manually."
+msgstr ""
+
+#: includes/importer.php:198
+msgid "Templates resolved to text"
+msgstr ""
+
+#: includes/admin.php:278
+msgid "Test connection / list projects"
+msgstr ""
+
+#: includes/geo-analysis.php:476
+msgid "Texto alternativo nas imagens"
+msgstr ""
+
+#: includes/admin.php:80
+msgid ""
+"The 12 GEO checks use the article text, title and excerpt, following noticiasupv3’s Portuguese "
+"editorial model."
+msgstr ""
+
+#: includes/admin.php:224
+msgid ""
+"The 25 most recently updated articles. Scores refresh when articles are saved. Scan to score "
+"older content; this runs locally in batches of 20."
+msgstr ""
+
+#: includes/importer.php:163
+msgid "The import changed in another tab. Reload this page."
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Thumbnail URL"
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Title"
+msgstr ""
+
+#: includes/admin.php:252
+msgid "Title separator"
+msgstr ""
+
+#: includes/admin.php:251
+msgid "Title template"
+msgstr ""
+
+#: includes/geo-analysis.php:366
+msgid "Todas as imagens descritas — é por aí que o conteúdo visual entra na resposta gerada."
+msgstr ""
+
+#: includes/geo-analysis.php:193
+msgid "Todas as secções cabem numa janela de recuperação."
+msgstr ""
+
+#: includes/geo-analysis.php:471
+msgid "Título e resumo"
+msgstr ""
+
+#: includes/geo-analysis.php:334
+msgid "Título e resumo com dimensão útil para servirem de âncora à resposta gerada."
+msgstr ""
+
+#: includes/geo-analysis.php:175
+msgid ""
+"Um subtítulo em forma de pergunta. Converta mais um ou dois para cobrir outras formulações da "
+"mesma dúvida."
+msgstr ""
+
+#: includes/importer.php:149
+msgid "Unknown import action."
+msgstr ""
+
+#: includes/openseo.php:8
+msgid "Unsupported OpenSEO operation."
+msgstr ""
+
+#: includes/analysis.php:49
+msgid "Use a concise slug describing the subject. Changing a published URL requires a redirect."
+msgstr ""
+
+#: includes/settings.php:51
+msgid "Use an HTTPS MCP endpoint without credentials, query parameters or fragments."
+msgstr ""
+
+#: includes/analysis.php:46
+msgid "Use the keyphrase naturally in the SEO title."
+msgstr ""
+
+#: includes/admin.php:45
+msgid "Use this image"
+msgstr ""
+
+#: includes/importer.php:199
+msgid "Uses a Yoast post-type indexing default; review site settings."
+msgstr ""
+
+#: includes/importer.php:202
+msgid "Value is invalid or empty after sanitization."
+msgstr ""
+
+#: includes/admin.php:236
+msgid "View WordPress XML sitemap"
+msgstr ""
+
+#: includes/geo-analysis.php:172
+msgid "Vários subtítulos em forma de pergunta — é assim que casam com o que o leitor escreve no motor."
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Working…"
+msgstr ""
+
+#: includes/analysis.php:44
+msgid "Write a useful summary of about 100–160 characters."
+msgstr ""
+
+#: includes/importer.php:190
+msgid "X description"
+msgstr ""
+
+#: includes/importer.php:190
+msgid "X image"
+msgstr ""
+
+#: includes/importer.php:190
+msgid "X title"
+msgstr ""
+
+#: includes/admin.php:164
+msgid "You cannot edit this article."
+msgstr ""
+
+#: includes/admin.php:42
+msgid "article processed"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "articles processed"
+msgstr ""
+
+#: includes/geo-analysis.php:191
+#, php-format, python-format
+msgid "maior secção: %d palavras"
+msgstr ""
+
+#: includes/geo-analysis.php:313
+#, php-format
+msgid "média de %1$d palavras, %2$d frase(s) acima de 40"
+msgstr ""
+
+#: includes/geo-analysis.php:331
+#, php-format
+msgid "título %1$d car., resumo %2$d car."
+msgstr ""
+
+#: includes/admin.php:131
+msgid "words"
+msgstr ""

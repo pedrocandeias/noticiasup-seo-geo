@@ -1,0 +1,25 @@
+# Generated releases and local dependencies.
+/dist/
+/node_modules/
+/vendor/
+
+# Local configuration, credentials and editor/agent state.
+.env
+.env.*
+!.env.example
+/.agents/
+/.codex/
+/.aws/
+/.claude/
+/.vscode/
+/.idea/
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+
+# Disposable browser output.
+/screenshots/
+/test-results/
+/playwright-report/
