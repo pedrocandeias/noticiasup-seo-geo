@@ -44,23 +44,7 @@
         const network = $('#nupsg-network');
         const publishing = $('.nupsg-publishing', editor);
         if (network && publishing) {
-            const fallback = JSON.parse(publishing.dataset.fallback);
             const output = $('#nupsg-publishing-details');
-            function socialDetails() {
-                editor.querySelectorAll('.nupsg-network').forEach(panel => { panel.hidden = panel.dataset.network !== network.value; });
-                const defaults = {
-                    title: $('#nupsg-preview-title')?.textContent || fallback.title,
-                    description: field('description') || fallback.description,
-                    image: fallback.image,
-                    keywords: field('keywords') || field('keyword'),
-                };
-                const values = ['title', 'description', 'image', 'keywords'].map(key => field(`social_${network.value}_${key}`) || field(`social_${key}`) || defaults[key] || '');
-                output.value = `${network.options[network.selectedIndex].text}\n\n${values[0]}\n\n${values[1]}\n\n${values[3]}\n\n${values[2]}`.trim();
-                $('#nupsg-copy-status').textContent = '';
-            }
-            network.addEventListener('change', socialDetails);
-            editor.addEventListener('input', socialDetails);
-            new MutationObserver(socialDetails).observe($('#nupsg-preview-title'), {childList:true,subtree:true});
             $('#nupsg-copy-social').addEventListener('click', async () => {
                 try {
                     await navigator.clipboard.writeText(output.value);
@@ -70,23 +54,23 @@
                     $('#nupsg-copy-status').textContent = config.i18n.copyFailed;
                 }
             });
-            socialDetails();
         }
         editor.querySelectorAll('.nupsg-choose-image').forEach(button => {
             const input = document.getElementById(button.dataset.field);
             const preview = $('.nupsg-image-preview', button.closest('.nupsg-field'));
             function showImage() {
-                const featured = publishing ? JSON.parse(publishing.dataset.fallback).image : '';
+                const featured = window.nupsgPreviews.featured();
                 const shared = input.id === 'nupsg-social_image' ? '' : field('social_image');
                 const url = input.value || shared || featured;
                 // Only http(s) images are previewed; PHP also validates saved URLs.
-                const valid = /^https?:\/\//i.test(url);
+                const valid = window.nupsgPreviews.safeImage(url);
                 preview.hidden = !valid;
                 if (valid) {
                     if (preview.getAttribute('src') !== url) preview.src = url;
                 } else preview.removeAttribute('src');
             }
             editor.addEventListener('input', showImage);
+            editor.addEventListener('nupsg:featured', showImage);
             $('.nupsg-clear-image', button.parentElement).addEventListener('click', () => {
                 input.value = ''; input.dispatchEvent(new Event('input', {bubbles:true}));
             });
@@ -128,6 +112,7 @@
         const status = $('#nupsg-analysis-status');
         function schedule() {
             const data = snapshot();
+            window.nupsgPreviews.refresh(data);
             const serialized = JSON.stringify(data);
             if (serialized === last) return;
             last = serialized;
@@ -138,6 +123,7 @@
             timer = setTimeout(() => analyze(data), 700);
         }
         async function analyze(data = snapshot()) {
+            window.nupsgPreviews.refresh(data);
             const current = ++sequence;
             controller?.abort();
             controller = new AbortController();
@@ -148,8 +134,7 @@
                 // HTML comes only from our authenticated, escaped PHP renderer.
                 $('#nupsg-seo-report').innerHTML = result.seo;
                 $('#nupsg-geo-report').innerHTML = result.geo;
-                $('#nupsg-preview-title').textContent = result.preview.title;
-                $('#nupsg-preview-description').textContent = result.preview.description;
+                window.nupsgPreviews.analyzed(result.preview);
                 status.textContent = '';
             } catch (error) {
                 if (error.name !== 'AbortError' && current === sequence) status.textContent = error.message;

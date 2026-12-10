@@ -11,7 +11,12 @@ const classic = process.env.NUPSG_TEST_CLASSIC === '1';
     page.on('pageerror', e => errors.push(e.message));
     async function openSocial() {
         await page.locator('#nupsg-tab-social').waitFor({state:'attached'});
-        if (!(await page.locator('#nupsg-tab-social').isVisible())) await page.getByRole('button',{name:/Meta Boxes/i}).first().press('Enter');
+        if (!classic) {
+            await page.waitForFunction(() => window.wp?.data?.select('core/editor')?.getCurrentPostId?.() === 1);
+            await page.evaluate(() => wp.data.dispatch('core/preferences').set('core/edit-post', 'metaBoxesMainIsOpen', true));
+        }
+        if (await page.locator('#nupsg-editor.closed').count()) await page.locator('#nupsg-editor .handlediv').click();
+        await page.locator('#nupsg-tab-social').waitFor({state:'visible'});
         await page.locator('#nupsg-tab-social').click();
     }
     async function save() {
@@ -53,7 +58,7 @@ const classic = process.env.NUPSG_TEST_CLASSIC === '1';
         await page.locator('[data-field="nupsg-social_youtube_image"].nupsg-choose-image').click();
         const library = page.getByRole('tab',{name:'Media Library',exact:true});
         if (await library.count()) await library.click();
-        await page.locator('.attachments .attachment').first().click();
+        await page.locator('.attachments .attachment:has(img[src*="logo-uporto"])').first().click();
         await page.getByRole('button',{name:'Use this image',exact:true}).click();
         const image = await page.locator('#nupsg-social_youtube_image').inputValue();
         assert.match(image, /logo-uporto/);

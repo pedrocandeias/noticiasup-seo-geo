@@ -31,6 +31,11 @@ final class NUPSG_Admin {
         wp_enqueue_style( 'nupsg', NUPSG_URL . 'assets/admin.css', array(), NUPSG_VERSION );
         if ( ! $editor && ! $dashboard ) { return; }
         $deps = $editor && use_block_editor_for_post_type( $screen->post_type ) ? array( 'wp-data' ) : array();
+        if ( $editor ) {
+            wp_enqueue_script( 'nupsg-previews', NUPSG_URL . 'assets/previews.js', $deps, NUPSG_VERSION, true );
+            wp_localize_script( 'nupsg-previews', 'nupsgPreviewLabels', NUPSG_Previews::labels() );
+            $deps[] = 'nupsg-previews';
+        }
         wp_enqueue_script( 'nupsg', NUPSG_URL . 'assets/admin.js', $deps, NUPSG_VERSION, true );
         wp_localize_script( 'nupsg', 'nupsg', array(
             'ajaxUrl' => admin_url( 'admin-ajax.php' ), 'nonce' => wp_create_nonce( 'nupsg' ),
@@ -64,7 +69,7 @@ final class NUPSG_Admin {
     public static function metabox( $post ) {
         wp_nonce_field( 'nupsg_save', 'nupsg_nonce' );
         $report = NUPSG_Analysis::post( $post );
-        echo '<div class="nupsg-editor" data-post-id="' . (int) $post->ID . '">';
+        echo '<div class="nupsg-editor" data-post-id="' . (int) $post->ID . '" data-preview="' . esc_attr( wp_json_encode( NUPSG_Previews::data( $post ) ) ) . '">';
         echo '<p class="description">' . esc_html__( 'Local editorial checks. Scores are guidance, not measured rankings or AI citations.', 'noticiasup-seo-geo' ) . '</p>';
         echo '<div class="nupsg-tabs" role="tablist" aria-label="' . esc_attr__( 'SEO and GEO', 'noticiasup-seo-geo' ) . '">';
         foreach ( array( 'search' => __( 'Search', 'noticiasup-seo-geo' ), 'geo' => 'GEO', 'social' => __( 'Social', 'noticiasup-seo-geo' ), 'advanced' => __( 'Advanced', 'noticiasup-seo-geo' ) ) as $id => $label ) {
@@ -75,7 +80,7 @@ final class NUPSG_Admin {
         self::field( $post, 'keywords', __( 'Keywords', 'noticiasup-seo-geo' ) );
         self::field( $post, 'title', __( 'SEO title', 'noticiasup-seo-geo' ) );
         self::field( $post, 'description', __( 'Meta description', 'noticiasup-seo-geo' ) );
-        echo '<div class="nupsg-preview"><small>' . esc_html__( 'Search preview · approximate', 'noticiasup-seo-geo' ) . '</small><div class="nupsg-preview-url">' . esc_html( get_permalink( $post ) ) . '</div><div id="nupsg-preview-title">' . esc_html( $report['preview']['title'] ) . '</div><p id="nupsg-preview-description">' . esc_html( $report['preview']['description'] ) . '</p></div>';
+        NUPSG_Previews::search( $post, $report['preview'] );
         echo '<div id="nupsg-seo-report">' . self::report( $report['seo'], 'SEO' ) . '</div></section>';
         echo '<section role="tabpanel" id="nupsg-panel-geo" aria-labelledby="nupsg-tab-geo" hidden>';
         self::field( $post, 'summary', __( 'Answer summary', 'noticiasup-seo-geo' ) );
@@ -91,6 +96,7 @@ final class NUPSG_Admin {
             echo '<option value="' . esc_attr( $network ) . '">' . esc_html( $label ) . '</option>';
         }
         echo '</select>' . NUPSG_Help::hint( 'network', 'nupsg-help-network' ) . '</p><p class="description">' . esc_html__( 'Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X has separate card tags. The remaining profiles are publishing details to copy into each network; they do not change that network automatically. YouTube details apply to a video only when entered during publishing.', 'noticiasup-seo-geo' ) . '</p>';
+        echo '<div class="nupsg-social-layout">';
         foreach ( NUPSG_Social::networks() as $network => $label ) {
             echo '<fieldset class="nupsg-network" data-network="' . esc_attr( $network ) . '"' . ( 'facebook' === $network ? '' : ' hidden' ) . '><legend>' . esc_html( $label ) . '</legend>';
             foreach ( array( 'title' => __( 'Title', 'noticiasup-seo-geo' ), 'description' => __( 'Description', 'noticiasup-seo-geo' ), 'image' => 'youtube' === $network ? __( 'Thumbnail URL', 'noticiasup-seo-geo' ) : __( 'Image URL', 'noticiasup-seo-geo' ), 'keywords' => __( 'Keywords / tags', 'noticiasup-seo-geo' ) ) as $field => $label ) {
@@ -98,6 +104,8 @@ final class NUPSG_Admin {
             }
             echo '</fieldset>';
         }
+        NUPSG_Previews::social();
+        echo '</div>';
         $base = NUPSG_Frontend::data( $post );
         $fallback = array( 'title' => $base['title'], 'description' => NUPSG_Frontend::plain_description( $post->post_excerpt ?: $post->post_content ), 'image' => get_the_post_thumbnail_url( $post, 'full' ) ?: '' );
         echo '<div class="nupsg-publishing" data-fallback="' . esc_attr( wp_json_encode( $fallback ) ) . '"><label for="nupsg-publishing-details">' . esc_html__( 'Publishing details · includes defaults', 'noticiasup-seo-geo' ) . '</label><textarea id="nupsg-publishing-details" aria-describedby="nupsg-help-publishing" class="widefat" rows="7" readonly></textarea>' . NUPSG_Help::hint( 'publishing', 'nupsg-help-publishing' ) . '<p><button type="button" class="button" id="nupsg-copy-social">' . esc_html__( 'Copy publishing details', 'noticiasup-seo-geo' ) . '</button> <span id="nupsg-copy-status" role="status" aria-live="polite"></span></p></div>';

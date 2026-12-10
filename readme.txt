@@ -3,7 +3,7 @@ Contributors: noticiasup
 Tags: seo, geo, structured-data, openseo, news
 Requires at least: 6.4
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,6 +26,10 @@ Source and self-hosting: https://github.com/every-app/open-seo
 Upload this directory to wp-content/plugins, activate the plugin, then open SEO + GEO in WordPress administration.
 
 == Changelog ==
+
+= 1.6.0 =
+* Add live mobile/desktop Google and social previews, including network images, shared defaults and featured-image updates in both editors.
+* Preview unsaved text immediately, with safe image handling and clear labels for manual publishing mockups.
 
 = 1.5.0 =
 * Add contextual field hints and a local, translated filling guide for editors, social profiles, settings and optional research.

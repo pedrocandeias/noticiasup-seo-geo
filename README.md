@@ -4,7 +4,7 @@ Plugin WordPress para otimização editorial de notícias, metadados de pesquisa
 
 Desenvolvido por [Pedro Candeias](https://pedrocandeias.net). Inclui tradução em **português europeu (`pt_PT`)** e funciona sem serviços externos para todas as funcionalidades locais de SEO e GEO.
 
-**Versão:** 1.5.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
+**Versão:** 1.6.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
 
 ## Funcionalidades
 
@@ -41,7 +41,7 @@ cd noticiasup-seo-geo
 ./deploy.sh --output-dir ./dist
 ```
 
-Carregue `dist/noticiasup-seo-geo-1.5.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
+Carregue `dist/noticiasup-seo-geo-1.6.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
 
 O pacote contém a pasta `noticiasup-seo-geo/` com os ficheiros necessários à instalação. Os testes, ficheiros de desenvolvimento e pacotes anteriores ficam de fora.
 
@@ -88,6 +88,14 @@ O motor GEO foi adaptado do tema `noticiasupv3`, mantendo os 12 critérios e as 
 
 O projeto não pretende reproduzir todas as funcionalidades do Yoast: não inclui gestão de redirecionamentos, edição de metadados de taxonomias, escrita automática com IA ou integração com o Search Console.
 
+## Pré-visualizações em tempo real
+
+O separador **Pesquisa** apresenta um cartão do Google com nome do site, título, descrição, data e imagem destacada. Pode alternar entre **Telemóvel** e **Computador**. O separador **Redes sociais** apresenta um cartão adaptado à rede selecionada, incluindo miniatura para YouTube e formatos de imagem para Instagram e TikTok.
+
+As pré-visualizações atualizam-se enquanto escreve, antes de guardar. Limpar um campo repõe os valores de recurso; nas imagens, a prioridade é **rede → imagem comum → imagem destacada**. Alterar ou remover a imagem destacada também atualiza os cartões nos editores clássico e de blocos.
+
+São simulações: o Google e as redes podem escolher outros textos ou recortes. Os perfis além de Facebook e X representam publicação manual; os campos têm de ser copiados para a rede. Uma pré-visualização não publica conteúdos nem garante indexação.
+
 ## Ajudas de preenchimento
 
 Os campos do editor, das definições e da pesquisa OpenSEO incluem uma instrução curta e uma ligação **Saber mais**. O guia integrado explica o objetivo de cada campo, dá exemplos e descreve os valores usados quando fica em branco. Inclui a prioridade das imagens, a publicação manual por rede e as opções avançadas de indexação.
@@ -127,7 +135,7 @@ As chaves guardadas nas definições não são cifradas na base de dados. Em alt
 
 ## Idiomas
 
-Inclui **Português (Portugal)**, com 347 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
+Inclui **Português (Portugal)**, com 366 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
 
 Os ficheiros `.pot`, `.po` e `.mo` estão em [`languages/`](languages/). Consulte as [instruções de tradução](languages/README.md) para atualizar o catálogo.
 

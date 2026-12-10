@@ -15,8 +15,8 @@ Requires WordPress 6.4+ and PHP 7.4+. No Composer, Node build, subscription, Ope
 
 Run `./deploy.sh` from this plugin directory (or invoke it by absolute path from anywhere). Like the NoticiasUP theme release workflow, it creates a versioned ZIP and matching unpacked folder in **wp-content/dist**:
 
-- `noticiasup-seo-geo-1.5.0.zip`
-- `noticiasup-seo-geo-1.5.0/noticiasup-seo-geo/`
+- `noticiasup-seo-geo-1.6.0.zip`
+- `noticiasup-seo-geo-1.6.0/noticiasup-seo-geo/`
 
 The ZIP contains a top-level `noticiasup-seo-geo/` directory, ready for WordPress **Plugins → Add New → Upload Plugin**. The unpacked plugin folder can also be copied into `wp-content/plugins/`. The script only builds local files; it does not upload, activate or change the database.
 
@@ -145,3 +145,11 @@ Run `tests/sitemaps.php` via WP-CLI with `--skip-plugins --skip-themes` in a dis
 ## Contextual field help
 
 `NUPSG_Help` supplies short hints and detailed local guidance from the same translated topic catalog. All editor fields (including the nine social profiles), settings and research inputs use `aria-describedby`. Help links open the relevant guide anchor in a separate tab with an accessible label announcing that behavior. The guide requires `edit_posts`, so authors can use it without settings permissions. It works without JavaScript and does not submit or mutate the editor form.
+
+## Live previews
+
+`NUPSG_Previews` renders local Google and network mockups. `assets/previews.js` resolves unsaved values immediately and accepts the authenticated analysis response for the current text. It uses text nodes for output and only HTTP(S) image URLs. Network fields take priority over shared defaults and current article values. The Google image always follows the featured image.
+
+Featured-image changes are read from the block editor store or the Classic Editor thumbnail panel. Missing media records are fetched through WordPress; results for a previously selected image are ignored. Clearing/removing an image resets the preview, and failed URLs show an unavailable state. This does not query Google or publish to a network.
+
+Run `tests/previews-browser.cjs` on the disposable localhost fixture documented above, with a pt_PT admin, attachment 4 as the featured image of post 1, and matching `NUPSG_TEST_CLASSIC=1/0` and `nupsg_test_classic` option. Optional `NUPSG_PREVIEW_SECOND_MEDIA` tests fetching an uncached attachment. It covers immediate typing with analysis AJAX blocked, nine profiles, device widths, excerpt updates, image priority, removal/replacement, unsafe/broken images, escaped text, noindex and mobile layout.

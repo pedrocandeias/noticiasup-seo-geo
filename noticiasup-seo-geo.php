@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Notícias U.Porto SEO + GEO
  * Description: Search metadata, editorial SEO and GEO analysis, structured data and OpenSEO research for Notícias U.Porto.
- * Version: 1.5.0
+ * Version: 1.6.0
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Pedro Candeias
@@ -13,7 +13,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'NUPSG_VERSION', '1.5.0' );
+define( 'NUPSG_VERSION', '1.6.0' );
 define( 'NUPSG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NUPSG_URL', plugin_dir_url( __FILE__ ) );
 
@@ -21,7 +21,7 @@ add_action( 'init', static function () {
     load_plugin_textdomain( 'noticiasup-seo-geo', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 }, 0 );
 
-foreach ( array( 'geo-analysis', 'settings', 'meta', 'analysis', 'frontend', 'social', 'sitemaps', 'openseo', 'importer', 'help', 'admin' ) as $module ) {
+foreach ( array( 'geo-analysis', 'settings', 'meta', 'analysis', 'frontend', 'social', 'sitemaps', 'openseo', 'importer', 'help', 'previews', 'admin' ) as $module ) {
     require_once NUPSG_DIR . 'includes/' . $module . '.php';
 }
 
