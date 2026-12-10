@@ -2,10 +2,10 @@
 # Distributed under the same GPL-2.0-or-later license as the plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Notícias U.Porto SEO + GEO 1.3.0\n"
+"Project-Id-Version: Notícias U.Porto SEO + GEO 1.4.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 12:14+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-10 10:42+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -1019,6 +1019,12 @@ msgstr ""
 msgid "Structured data type"
 msgstr ""
 
+#: includes/admin.php:236
+msgid ""
+"Submit this sitemap index URL in Google Search Console. It updates automatically when content "
+"changes."
+msgstr ""
+
 #: includes/geo-analysis.php:431
 msgid "Subtítulos em forma de pergunta"
 msgstr ""
@@ -1137,7 +1143,7 @@ msgid "Value is invalid or empty after sanitization."
 msgstr ""
 
 #: includes/admin.php:236
-msgid "View WordPress XML sitemap"
+msgid "View XML sitemap"
 msgstr ""
 
 #: includes/geo-analysis.php:172

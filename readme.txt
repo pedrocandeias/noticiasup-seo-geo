@@ -3,7 +3,7 @@ Contributors: noticiasup
 Tags: seo, geo, structured-data, openseo, news
 Requires at least: 6.4
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,6 +26,9 @@ Source and self-hosting: https://github.com/every-app/open-seo
 Upload this directory to wp-content/plugins, activate the plugin, then open SEO + GEO in WordPress administration.
 
 == Changelog ==
+
+= 1.4.0 =
+Added standalone XML sitemaps at sitemap_index.xml, per-post-type pagination, featured images, modification dates, sitemap.xml/wp-sitemap.xml redirects, robots.txt discovery and automatic cache invalidation. Other active SEO plugins retain sitemap ownership.
 
 = 1.3.0 =
 Added bundled European Portuguese translations (pt_PT), translated JavaScript messages and importer field labels, and changed the plugin author to Pedro Candeias.

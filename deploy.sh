@@ -47,6 +47,7 @@ RELEASE_FILES=(
   "includes/admin.php" "includes/analysis.php" "includes/frontend.php"
   "includes/geo-analysis.php" "includes/importer.php" "includes/meta.php"
   "includes/openseo.php" "includes/settings.php" "includes/social.php"
+  "includes/sitemaps.php"
   "assets/admin.css" "assets/admin.js"
   "languages/noticiasup-seo-geo.pot"
   "languages/noticiasup-seo-geo-pt_PT.po" "languages/noticiasup-seo-geo-pt_PT.mo"

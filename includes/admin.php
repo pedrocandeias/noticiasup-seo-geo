@@ -232,8 +232,9 @@ final class NUPSG_Admin {
         if ( ! get_option( 'blog_public' ) ) {
             echo '<p>' . esc_html__( 'Search indexing is disabled in WordPress Reading settings. llms.txt is also disabled.', 'noticiasup-seo-geo' ) . '</p>';
         } else {
-            $sitemap = get_sitemap_url( 'index' );
-            if ( $sitemap ) { echo '<p><a href="' . esc_url( $sitemap ) . '">' . esc_html__( 'View WordPress XML sitemap', 'noticiasup-seo-geo' ) . '</a></p>'; }
+            $sitemap = NUPSG_Settings::competitor() ? ( defined( 'WPSEO_VERSION' ) ? home_url( '/sitemap_index.xml' ) : get_sitemap_url( 'index' ) ) : NUPSG_Sitemaps::url();
+            if ( $sitemap ) { echo '<p><a href="' . esc_url( $sitemap ) . '">' . esc_html__( 'View XML sitemap', 'noticiasup-seo-geo' ) . '</a></p>'; }
+            if ( ! NUPSG_Settings::competitor() ) { echo '<p>' . esc_html__( 'Submit this sitemap index URL in Google Search Console. It updates automatically when content changes.', 'noticiasup-seo-geo' ) . '</p>'; }
             if ( NUPSG_Settings::get( 'llms' ) && ! NUPSG_Settings::competitor() ) { echo '<p><a href="' . esc_url( home_url( '/llms.txt' ) ) . '">llms.txt</a></p>'; }
         }
         echo '</section>';

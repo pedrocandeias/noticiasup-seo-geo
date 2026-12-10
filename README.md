@@ -4,7 +4,7 @@ Plugin WordPress para otimização editorial de notícias, metadados de pesquisa
 
 Desenvolvido por [Pedro Candeias](https://pedrocandeias.net). Inclui tradução em **português europeu (`pt_PT`)** e funciona sem serviços externos para todas as funcionalidades locais de SEO e GEO.
 
-**Versão:** 1.3.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
+**Versão:** 1.4.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
 
 ## Funcionalidades
 
@@ -13,7 +13,7 @@ Desenvolvido por [Pedro Candeias](https://pedrocandeias.net). Inclui tradução 
 - **Redes sociais:** imagem, título, descrição e palavras-chave independentes para Facebook, Instagram, LinkedIn, X, Threads, Bluesky, Mastodon, TikTok e YouTube.
 - **Importação do Yoast:** pré-visualização, processamento em lotes, interrupção e retoma, preservação dos valores existentes e relatório dos campos a rever.
 - **Dados estruturados:** Organization, WebSite, WebPage, NewsArticle/Article e BreadcrumbList em JSON-LD.
-- **Descoberta de conteúdos:** integração com os mapas XML nativos do WordPress e índice `llms.txt` opcional.
+- **Descoberta de conteúdos:** índice XML próprio com endereços compatíveis com o Yoast e índice `llms.txt` opcional.
 - **Resumo editorial:** campo manual «Em resumo», apresentado no artigo e incluído nos dados estruturados.
 - **OpenSEO opcional:** consulta de projetos, palavras-chave e visibilidade na IA através de uma instância alojada ou própria do [OpenSEO](https://github.com/every-app/open-seo).
 
@@ -41,7 +41,7 @@ cd noticiasup-seo-geo
 ./deploy.sh --output-dir ./dist
 ```
 
-Carregue `dist/noticiasup-seo-geo-1.3.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
+Carregue `dist/noticiasup-seo-geo-1.4.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
 
 O pacote contém a pasta `noticiasup-seo-geo/` com os ficheiros necessários à instalação. Os testes, ficheiros de desenvolvimento e pacotes anteriores ficam de fora.
 
@@ -88,6 +88,29 @@ O motor GEO foi adaptado do tema `noticiasupv3`, mantendo os 12 critérios e as 
 
 O projeto não pretende reproduzir todas as funcionalidades do Yoast: não inclui gestão de redirecionamentos, edição de metadados de taxonomias, escrita automática com IA ou integração com o Search Console.
 
+## Sitemaps XML
+
+Sem outro plugin SEO ativo, o plugin disponibiliza automaticamente:
+
+| Endereço | Conteúdo |
+| --- | --- |
+| `/sitemap_index.xml` | Índice a submeter manualmente no Google Search Console |
+| `/post-sitemap.xml` | Artigos publicados e indexáveis |
+| `/post-sitemap2.xml`, etc. | Páginas seguintes, até 1 000 URL por ficheiro |
+| `/page-sitemap.xml` | Páginas publicadas e indexáveis |
+| `/{tipo}-sitemap.xml` | Outros tipos de conteúdo públicos e acessíveis |
+| `/sitemap.xml` e `/wp-sitemap.xml` | Redirecionamento permanente para o índice |
+
+Inclui as datas de atualização dos artigos e as imagens de destaque. Exclui rascunhos, conteúdos privados, artigos protegidos por palavra-passe, artigos com `noindex`, anexos e artigos cujo URL canónico aponta para outro endereço. O `noindex` antigo do Yoast é respeitado quando não existe uma definição própria que o substitua.
+
+O índice é anunciado no `robots.txt` virtual do WordPress. A cache é invalidada ao alterar os artigos e os metadados relevantes; não é necessário gerar ficheiros manualmente. Desativar a indexação nas definições de Leitura do WordPress também desativa os sitemaps.
+
+**Migração do Yoast:** enquanto o Yoast estiver ativo, continua a gerir os sitemaps. Após a sua desativação, o nosso índice assume `/sitemap_index.xml`. O plugin não desativa o Yoast nem submete sitemaps ao Google. Reveja as definições globais de indexação do Yoast, que não são importadas automaticamente, e abra o índice antes de o submeter. As regras do servidor devem encaminhar os endereços XML para o WordPress; um ficheiro XML estático pode sobrepor-se ao plugin.
+
+Em instalações sem ligações permanentes amigáveis, o endereço apresentado pelo plugin usa `?nupsg_sitemap=index`; os ficheiros por tipo usam `?nupsg_sitemap=post&nupsg_page=1`.
+
+Esta versão inclui páginas individuais e a página inicial, mas não índices específicos de categorias, etiquetas, autores, Google News ou vídeos. Não reproduz todas as extensões de sitemap do Yoast.
+
 ## OpenSEO e privacidade
 
 **SEO, GEO, metadados e campos sociais não precisam de uma chave de API nem de uma instância OpenSEO.**
@@ -98,7 +121,7 @@ As chaves guardadas nas definições não são cifradas na base de dados. Em alt
 
 ## Idiomas
 
-Inclui **Português (Portugal)**, com 271 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
+Inclui **Português (Portugal)**, com 272 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
 
 Os ficheiros `.pot`, `.po` e `.mo` estão em [`languages/`](languages/). Consulte as [instruções de tradução](languages/README.md) para atualizar o catálogo.
 

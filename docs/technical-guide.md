@@ -15,8 +15,8 @@ Requires WordPress 6.4+ and PHP 7.4+. No Composer, Node build, subscription, Ope
 
 Run `./deploy.sh` from this plugin directory (or invoke it by absolute path from anywhere). Like the NoticiasUP theme release workflow, it creates a versioned ZIP and matching unpacked folder in **wp-content/dist**:
 
-- `noticiasup-seo-geo-1.3.0.zip`
-- `noticiasup-seo-geo-1.3.0/noticiasup-seo-geo/`
+- `noticiasup-seo-geo-1.4.0.zip`
+- `noticiasup-seo-geo-1.4.0/noticiasup-seo-geo/`
 
 The ZIP contains a top-level `noticiasup-seo-geo/` directory, ready for WordPress **Plugins → Add New → Upload Plugin**. The unpacked plugin folder can also be copied into `wp-content/plugins/`. The script only builds local files; it does not upload, activate or change the database.
 
@@ -39,7 +39,7 @@ European Portuguese (`pt_PT`) is bundled in `languages/` and loads automatically
 - Document titles, meta descriptions, Open Graph and Twitter cards on supported singular pages; site metadata on the home/posts page.
 - Organization, WebSite, WebPage, NewsArticle/Article and BreadcrumbList JSON-LD. Article authors and publication/modification dates come from WordPress.
 - An optional manually written answer summary, visible to readers as “Em resumo” and used as the article's `abstract`.
-- Integration with **WordPress core XML sitemaps**, excluding password-protected and noindex articles. No competing custom sitemap implementation.
+- Standalone XML sitemap index at `/sitemap_index.xml`, paginated children per public post type (1,000 URLs maximum), featured images and modification dates. `/sitemap.xml` and `/wp-sitemap.xml` redirect to the index. Other active SEO plugins retain sitemap ownership.
 - Optional `/llms.txt` with up to 100 recent, public, indexable articles. Draft, private, password-protected, noindex and alternate-canonical articles are excluded. WordPress's site privacy setting is respected.
 - Optional OpenSEO project listing, saved keywords, keyword research, AI visibility tracker and stored visibility results.
 
@@ -49,7 +49,7 @@ This is an initial implementation, not complete Yoast feature parity: there is n
 
 ## Existing Yoast and noticiasupv3 data
 
-When Yoast SEO, Rank Math, All in One SEO or The SEO Framework is active, this plugin defers titles, metadata, robots, JSON-LD, sitemap filtering and `llms.txt` to the active SEO owner. With Yoast, explicitly saved shared/Facebook and X social overrides are passed to Yoast's existing card renderer, without duplicate tags. Other SEO plugins retain their own social output. Local analysis and the optional visible summary remain available. It never silently deactivates another plugin.
+When Yoast SEO, Rank Math, All in One SEO or The SEO Framework is active, this plugin defers titles, metadata, robots, JSON-LD, sitemap generation and `llms.txt` to the active SEO owner. With Yoast, explicitly saved shared/Facebook and X social overrides are passed to Yoast's existing card renderer, without duplicate tags. Other SEO plugins retain their own social output. Local analysis and the optional visible summary remain available. It never silently deactivates another plugin.
 
 ### Social profiles per article
 
@@ -131,3 +131,13 @@ The importer has 45 additional regression assertions covering preview-only behav
 The social suite adds 72 assertions for all nine profiles, fallbacks, sanitization, permissions, card output, structured keywords, Yoast compatibility and X import mappings. `tests/social-browser.cjs` uses the disposable localhost site on port 8092, administrator `import-test`, post 1, an image named `logo-uporto` in its Media Library and a minimal theme with `wp_head()`. It checks all profiles, image selection, clipboard, persistence, cleared overrides, public cards and mobile layout. Run once with Gutenberg and again with Classic Editor enabled and `NUPSG_TEST_CLASSIC=1`; the latter can also run with Yoast active to check coexistence. Never use these fixture tests on real articles.
 
 License: GPL-2.0-or-later.
+
+## Sitemap implementation and tests
+
+`NUPSG_Sitemaps` owns XML output only when the site is public and no recognized SEO competitor is active. It replaces the core sitemap generator and adds the index to WordPress’s virtual robots.txt. Request paths are matched relative to `home_url()`, including subdirectory sites. Direct query endpoints support plain permalinks. No rewrite flush is required after deactivating Yoast. Static server files and upstream caching remain outside the plugin’s control.
+
+The index caches page manifests for ten minutes and child records for fifteen minutes, using a generation token invalidated by post, term, relevant post-meta and site-configuration changes. SQL reads at most 500 lightweight post records at a time; it does not fetch article bodies to build the index. Candidate URLs are checked against explicit canonical overrides before pagination. Delivery rechecks post visibility, passwords, noindex and canonicals. Post and image caches are primed in batches. Evicted child caches are rebuilt. Database failures return HTTP 503; missing pages and private sites return 404.
+
+The default maximum is 1,000 URLs per child, adjustable downward with `nupsg_sitemap_entries_per_page`. Only public/viewable types selected by `nupsg_post_types` participate; attachments are excluded. Static home pages appear through the page provider, and a posts-based homepage appears in the post sitemap. Images are featured images, not arbitrary images extracted from article HTML. Taxonomy/author archives and News/video extensions are not generated. Yoast’s global indexability settings are not migrated automatically.
+
+Run `tests/sitemaps.php` via WP-CLI with `--skip-plugins --skip-themes` in a disposable InnoDB installation. `tests/sitemaps-http.cjs` requires the disposable database `nupsg_importer_test` at `http://127.0.0.1:8092`, a featured-image attachment, a minimal theme, and Yoast available for activation. It edits only that test site and checks aliases, XML, pagination, robots, privacy and taking over after Yoast is deactivated. Never run fixture tests against real content.
