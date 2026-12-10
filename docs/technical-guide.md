@@ -15,8 +15,8 @@ Requires WordPress 6.4+ and PHP 7.4+. No Composer, Node build, subscription, Ope
 
 Run `./deploy.sh` from this plugin directory (or invoke it by absolute path from anywhere). Like the NoticiasUP theme release workflow, it creates a versioned ZIP and matching unpacked folder in **wp-content/dist**:
 
-- `noticiasup-seo-geo-1.4.0.zip`
-- `noticiasup-seo-geo-1.4.0/noticiasup-seo-geo/`
+- `noticiasup-seo-geo-1.5.0.zip`
+- `noticiasup-seo-geo-1.5.0/noticiasup-seo-geo/`
 
 The ZIP contains a top-level `noticiasup-seo-geo/` directory, ready for WordPress **Plugins → Add New → Upload Plugin**. The unpacked plugin folder can also be copied into `wp-content/plugins/`. The script only builds local files; it does not upload, activate or change the database.
 
@@ -141,3 +141,7 @@ The index caches page manifests for ten minutes and child records for fifteen mi
 The default maximum is 1,000 URLs per child, adjustable downward with `nupsg_sitemap_entries_per_page`. Only public/viewable types selected by `nupsg_post_types` participate; attachments are excluded. Static home pages appear through the page provider, and a posts-based homepage appears in the post sitemap. Images are featured images, not arbitrary images extracted from article HTML. Taxonomy/author archives and News/video extensions are not generated. Yoast’s global indexability settings are not migrated automatically.
 
 Run `tests/sitemaps.php` via WP-CLI with `--skip-plugins --skip-themes` in a disposable InnoDB installation. `tests/sitemaps-http.cjs` requires the disposable database `nupsg_importer_test` at `http://127.0.0.1:8092`, a featured-image attachment, a minimal theme, and Yoast available for activation. It edits only that test site and checks aliases, XML, pagination, robots, privacy and taking over after Yoast is deactivated. Never run fixture tests against real content.
+
+## Contextual field help
+
+`NUPSG_Help` supplies short hints and detailed local guidance from the same translated topic catalog. All editor fields (including the nine social profiles), settings and research inputs use `aria-describedby`. Help links open the relevant guide anchor in a separate tab with an accessible label announcing that behavior. The guide requires `edit_posts`, so authors can use it without settings permissions. It works without JavaScript and does not submit or mutate the editor form.

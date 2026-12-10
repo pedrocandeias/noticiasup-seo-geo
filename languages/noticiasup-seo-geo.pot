@@ -1,17 +1,26 @@
-# Translation template for Notícias U.Porto SEO + GEO.
-# Distributed under the same GPL-2.0-or-later license as the plugin.
+# Copyright (C) 2026 Pedro Candeias
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Notícias U.Porto SEO + GEO 1.4.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 12:14+0000\n"
-"PO-Revision-Date: 2026-12-10 10:42+0000\n"
+"Project-Id-Version: Notícias U.Porto SEO + GEO 1.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/noticiasup-seo-geo\n"
+"POT-Creation-Date: 2026-12-10 11:52+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
+
+#: includes/help.php:126
+#, python-format
+msgid ""
+"%%title%% is the article title, %%sitename%% the WordPress site title, %%sep%% the separator "
+"below, %%tagline%% the WordPress tagline and %%excerpt%% the article excerpt. This template is "
+"used when an article’s SEO title is blank. Keep the percent signs intact. Keep %%title%% in the "
+"template to include the article title."
+msgstr ""
 
 #: includes/geo-analysis.php:207
 #, php-format
@@ -54,7 +63,7 @@ msgid_plural "%d perguntas"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin.php:58
+#: includes/admin.php:60
 #, php-format, python-format
 msgid ""
 "%s currently owns search titles, metadata, schema and sitemaps. SEO + GEO analysis remains "
@@ -62,15 +71,19 @@ msgid ""
 "Other SEO plugins retain their own social output."
 msgstr ""
 
-#: includes/admin.php:228
+#: includes/admin.php:230
 msgid "(no title)"
 msgstr ""
 
-#: includes/admin.php:221
+#: includes/help.php:189
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/admin.php:223
 msgid "12 editorial checks"
 msgstr ""
 
-#: includes/admin.php:231
+#: includes/admin.php:233
 msgid ""
 "80–100: good · 55–79: needs work · 0–54: priorities to address. These are editorial heuristics, "
 "not ranking predictions."
@@ -82,11 +95,11 @@ msgid ""
 "da página."
 msgstr ""
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "AI visibility results"
 msgstr ""
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "AI visibility tracker"
 msgstr ""
 
@@ -96,12 +109,29 @@ msgid ""
 "muito mais citável do que uma afirmação genérica."
 msgstr ""
 
+#: includes/help.php:60
+msgid ""
+"Adapt the description for this network. Blank uses the shared description, then the article "
+"defaults."
+msgstr ""
+
+#: includes/help.php:55
+msgid "Adapt the title for this network. Blank uses the shared social title, then the SEO title."
+msgstr ""
+
 #: includes/importer.php:147
 msgid "Administrator permission is required."
 msgstr ""
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Advanced"
+msgstr ""
+
+#: includes/help.php:151
+msgid ""
+"After saving the connection, use Test connection / list projects in the OpenSEO tab and copy the "
+"intended project’s ID here. Use the ID, not its display name. The selected project determines the"
+" research context, including its market and language settings."
 msgstr ""
 
 #: includes/analysis.php:42
@@ -122,15 +152,23 @@ msgstr ""
 msgid "Another import request is running. Try resuming shortly."
 msgstr ""
 
-#: includes/admin.php:79
+#: includes/admin.php:81 includes/help.php:29
 msgid "Answer summary"
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/help.php:31
+msgid ""
+"Answer the main question directly: who, what, when or where, as relevant. Example: “Applications "
+"for the research grants are open until 30 June. Students can apply through the university "
+"portal.” Confirm every fact against the article. The text appears as “Em resumo” and in article "
+"structured data; leave blank to omit it."
+msgstr ""
+
+#: includes/admin.php:226
 msgid "Article"
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Article health"
 msgstr ""
 
@@ -158,7 +196,7 @@ msgstr ""
 msgid "Artigo curto — não precisa de subtítulos para ser fragmentado."
 msgstr ""
 
-#: includes/admin.php:104
+#: includes/admin.php:106
 msgid "Ask crawlers not to follow links on this article"
 msgstr ""
 
@@ -166,11 +204,19 @@ msgstr ""
 msgid "Atribuição sem citação"
 msgstr ""
 
-#: includes/admin.php:108
+#: includes/admin.php:110
 msgid "Automatic"
 msgstr ""
 
-#: includes/admin.php:82
+#: includes/help.php:96
+msgid ""
+"Automatic uses NewsArticle for posts and WebPage for pages. Select Article for a general "
+"editorial article, NewsArticle for a news story, or WebPage for a page without an article node. "
+"This describes the content to machines and does not change its visible layout. Structured data "
+"output must be enabled in Settings."
+msgstr ""
+
+#: includes/admin.php:84
 msgid ""
 "Blank network fields use these defaults, then the SEO title, description, featured image and "
 "keywords. Save or update the article to keep your changes."
@@ -188,28 +234,63 @@ msgstr ""
 msgid "Break longer articles into useful H2/H3 sections."
 msgstr ""
 
-#: includes/admin.php:48
+#: includes/help.php:120
+msgid "Briefly describe the site’s subject and audience."
+msgstr ""
+
+#: includes/admin.php:50
 msgid "CPC (USD)"
 msgstr ""
 
-#: includes/admin.php:43
+#: includes/admin.php:45
 msgid "Cached result (up to 5 minutes old)."
 msgstr ""
 
-#: includes/admin.php:103 includes/importer.php:188
+#: includes/admin.php:105 includes/help.php:79 includes/importer.php:188
 msgid "Canonical URL"
 msgstr ""
 
-#: includes/admin.php:125
+#: includes/help.php:45
+msgid "Choose a common image for social sharing. Blank uses the featured image."
+msgstr ""
+
+#: includes/help.php:195
+msgid ""
+"Choose a field to see how to fill it in. This guide opens separately so you can keep your article"
+" or settings open."
+msgstr ""
+
+#: includes/admin.php:127
 msgid "Choose image"
 msgstr ""
 
-#: includes/admin.php:44
+#: includes/admin.php:46
 msgid "Choose social image"
+msgstr ""
+
+#: includes/help.php:130
+#, python-format
+msgid "Choose the character that replaces %%sep%%, such as – or |."
 msgstr ""
 
 #: includes/analysis.php:45
 msgid "Choose the main phrase that describes the reader’s search intent."
+msgstr ""
+
+#: includes/help.php:10
+msgid "Choose the main phrase that describes this article."
+msgstr ""
+
+#: includes/help.php:100
+msgid "Choose the network whose publishing details you want to edit."
+msgstr ""
+
+#: includes/help.php:70
+msgid "Choose the video thumbnail. Blank uses the shared social image, then the featured image."
+msgstr ""
+
+#: includes/help.php:65
+msgid "Choose this network’s image. Blank uses the shared social image, then the featured image."
 msgstr ""
 
 #: includes/geo-analysis.php:224
@@ -220,11 +301,11 @@ msgstr ""
 msgid "Citações atribuídas"
 msgstr ""
 
-#: includes/admin.php:125
+#: includes/admin.php:127
 msgid "Clear override"
 msgstr ""
 
-#: includes/admin.php:204
+#: includes/admin.php:206
 msgid "Clearer stories. Better discovery."
 msgstr ""
 
@@ -236,23 +317,20 @@ msgstr ""
 msgid "Com lista ou tabela"
 msgstr ""
 
-#: includes/admin.php:73
-msgid ""
-"Comma-separated topics for article structured data and social publishing defaults. The focus "
-"keyphrase above controls SEO analysis."
-msgstr ""
-
-#: includes/admin.php:86
-msgid ""
-"Comma-separated topics or hashtags for publishing. These are not added as search-engine meta "
-"keywords."
+#: includes/help.php:125
+#, python-format
+msgid "Combine title variables, for example: %%title%% %%sep%% %%sitename%%."
 msgstr ""
 
 #: includes/importer.php:165
 msgid "Complete a preview before starting the import."
 msgstr ""
 
-#: includes/admin.php:169
+#: includes/help.php:170
+msgid "Confirm only if you want to use your OpenSEO / DataForSEO research credits."
+msgstr ""
+
+#: includes/admin.php:171
 msgid "Content is too large to analyze."
 msgstr ""
 
@@ -266,7 +344,7 @@ msgid ""
 "de extrair correctamente."
 msgstr ""
 
-#: includes/admin.php:101
+#: includes/admin.php:103
 msgid "Copy publishing details"
 msgstr ""
 
@@ -275,6 +353,24 @@ msgid ""
 "Copy saved titles, descriptions, focus keyphrases, canonical URLs, explicit indexing/follow "
 "flags, Open Graph and Twitter/X fields and supported article schema types into SEO + GEO. Works "
 "with Yoast active or inactive."
+msgstr ""
+
+#: includes/help.php:116
+msgid ""
+"Copy the file URL from the WordPress media library, for example https://example.org/wp-"
+"content/uploads/logo.png. Use the publisher’s logo, not an article photograph. It is used in "
+"publisher structured data and as the image for non-article social metadata. Blank omits this "
+"logo."
+msgstr ""
+
+#: includes/help.php:150
+msgid "Copy the project ID from your OpenSEO project list."
+msgstr ""
+
+#: includes/help.php:105
+msgid ""
+"Copy these resolved values to publish on the selected network. Edit the fields above to change "
+"them."
 msgstr ""
 
 #: includes/importer.php:194
@@ -302,7 +398,7 @@ msgstr ""
 msgid "Could not start the preview."
 msgstr ""
 
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "Credentials saved"
 msgstr ""
 
@@ -318,7 +414,15 @@ msgstr ""
 msgid "Densidade de dados concretos suficiente — números e datas são o que os modelos citam textualmente."
 msgstr ""
 
-#: includes/admin.php:94
+#: includes/help.php:21
+#, python-format
+msgid ""
+"Describe the article accurately, for example: “U.Porto opens applications for research grants”. "
+"You can use %%title%%, %%sitename%% and %%sep%%. This field changes the search metadata, not the "
+"article heading. The preview is approximate; search engines may display different text."
+msgstr ""
+
+#: includes/admin.php:96
 msgid "Description"
 msgstr ""
 
@@ -326,11 +430,11 @@ msgstr ""
 msgid "Descriptive URL"
 msgstr ""
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Difficulty"
 msgstr ""
 
-#: includes/admin.php:231
+#: includes/admin.php:233
 msgid "Discovery"
 msgstr ""
 
@@ -341,12 +445,44 @@ msgid ""
 "bloco recuperável."
 msgstr ""
 
+#: includes/help.php:101
+msgid ""
+"Each network keeps its own title, description, image and keywords. Switching networks does not "
+"save the article; use Save or Update to persist all changes. Blank fields inherit the shared "
+"values. Only Facebook and X control public link metadata; other profiles support manual "
+"publishing."
+msgstr ""
+
 #: includes/frontend.php:158
 msgid "Em resumo"
 msgstr ""
 
+#: includes/help.php:140
+msgid "Enable the optional index of up to 100 public, indexable articles."
+msgstr ""
+
+#: includes/help.php:135
+msgid "Enable to describe the publisher, site and articles in structured data."
+msgstr ""
+
+#: includes/help.php:155
+msgid "Enter a key for the optional research connection. Blank keeps the saved key."
+msgstr ""
+
 #: includes/openseo.php:20
 msgid "Enter a seed of 1–200 characters and acknowledge that research uses OpenSEO credits."
+msgstr ""
+
+#: includes/help.php:145
+msgid "Enter the HTTPS MCP address only if you use the optional OpenSEO research connection."
+msgstr ""
+
+#: includes/help.php:110
+msgid "Enter the official name of the organisation publishing the site."
+msgstr ""
+
+#: includes/help.php:165
+msgid "Enter the topic you want to research, for example: university scholarships."
 msgstr ""
 
 #: includes/geo-analysis.php:456
@@ -373,7 +509,33 @@ msgstr ""
 msgid "Estrutura em secções"
 msgstr ""
 
-#: includes/admin.php:104
+#: includes/help.php:121
+#, python-format
+msgid ""
+"Example: “News about research, teaching and university life at U.Porto”. Used as the description "
+"on non-article views and in llms.txt when enabled. Individual articles use their own "
+"descriptions. This does not change the WordPress tagline used by %%tagline%%."
+msgstr ""
+
+#: includes/help.php:51
+msgid ""
+"Example: “U.Porto, science, #research”. These are publishing details you can copy to a network, "
+"not search-engine meta keywords. Adapt hashtags to the publication and avoid unrelated terms. "
+"Network-specific keywords take priority over this common list."
+msgstr ""
+
+#: includes/help.php:111
+msgid ""
+"Example: “Universidade do Porto”. This identifies the publisher in structured data. It is "
+"separate from individual article authors and from the WordPress site title. Use a consistent name"
+" rather than a keyword list."
+msgstr ""
+
+#: includes/help.php:84
+msgid "Exclude from indexing"
+msgstr ""
+
+#: includes/admin.php:106
 msgid "Exclude this article from search indexing and the sitemap"
 msgstr ""
 
@@ -387,12 +549,34 @@ msgstr ""
 msgid "Existing fields protected"
 msgstr ""
 
-#: includes/admin.php:91
+#: includes/help.php:26
+msgid ""
+"Explain what the reader will find, using facts from the article. Example: “Find out who can apply"
+" for the U.Porto research grants and how to submit an application.” Avoid lists of keywords. This"
+" is a suggested search description; the displayed snippet may differ."
+msgstr ""
+
+#: includes/help.php:41
+msgid ""
+"Explain why the article is useful to the reader, without adding facts absent from the article. A "
+"description entered for an individual network takes priority. If both are blank, the plugin uses "
+"the meta description, excerpt or article introduction."
+msgstr ""
+
+#: includes/admin.php:93
 msgid ""
 "Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X"
 " has separate card tags. The remaining profiles are publishing details to copy into each network;"
 " they do not change that network automatically. YouTube details apply to a video only when "
 "entered during publishing."
+msgstr ""
+
+#: includes/help.php:56
+msgid ""
+"Facebook supplies the shared Open Graph preview, which other networks may also read. X has "
+"separate card metadata. For the other networks, including YouTube video titles, use Copy "
+"publishing details and enter the text when publishing; saving this field does not publish to the "
+"network."
 msgstr ""
 
 #: includes/geo-analysis.php:278
@@ -401,6 +585,10 @@ msgstr ""
 
 #: includes/geo-analysis.php:281
 msgid "Falta nome de pessoa"
+msgstr ""
+
+#: includes/admin.php:8 includes/help.php:195
+msgid "Field guide"
 msgstr ""
 
 #: includes/importer.php:196
@@ -419,7 +607,7 @@ msgstr ""
 msgid "First 20 fields to review (article ID, field and reason)"
 msgstr ""
 
-#: includes/admin.php:72 includes/analysis.php:45 includes/importer.php:187
+#: includes/admin.php:74 includes/analysis.php:45 includes/help.php:9 includes/importer.php:187
 msgid "Focus keyphrase"
 msgstr ""
 
@@ -431,7 +619,7 @@ msgstr ""
 msgid "Fontes externas ligadas — reforça a verificabilidade que os motores generativos privilegiam."
 msgstr ""
 
-#: includes/admin.php:177 includes/admin.php:193
+#: includes/admin.php:179 includes/admin.php:195
 msgid "Forbidden."
 msgstr ""
 
@@ -453,6 +641,10 @@ msgid ""
 "inteiras, as longas são truncadas."
 msgstr ""
 
+#: includes/help.php:195
+msgid "Help topics"
+msgstr ""
+
 #: includes/geo-analysis.php:227
 msgid ""
 "Há atribuição mas nenhuma citação directa. Uma frase entre aspas, com nome e cargo, é material "
@@ -471,7 +663,7 @@ msgid ""
 "perdem o contexto."
 msgstr ""
 
-#: includes/admin.php:281
+#: includes/admin.php:285
 msgid "I understand this research uses my OpenSEO / DataForSEO credits."
 msgstr ""
 
@@ -479,7 +671,7 @@ msgstr ""
 msgid "Identifique as pessoas com nome completo e cargo, em vez de \"o investigador\" ou \"a equipa\"."
 msgstr ""
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Image URL"
 msgstr ""
 
@@ -491,7 +683,7 @@ msgstr ""
 msgid "Import complete. Yoast data and existing SEO + GEO fields were preserved."
 msgstr ""
 
-#: includes/admin.php:205
+#: includes/admin.php:207
 msgid "Import from Yoast"
 msgstr ""
 
@@ -515,7 +707,7 @@ msgstr ""
 msgid "Instituição e pessoas nomeadas"
 msgstr ""
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Intent"
 msgstr ""
 
@@ -527,8 +719,12 @@ msgstr ""
 msgid "Introduce the subject clearly in the first 100 words."
 msgstr ""
 
-#: includes/admin.php:167
+#: includes/admin.php:169
 msgid "Invalid input."
+msgstr ""
+
+#: includes/help.php:95
+msgid "Keep Automatic unless the content needs a different structured data type."
 msgstr ""
 
 #: includes/analysis.php:47
@@ -543,19 +739,19 @@ msgstr ""
 msgid "Keyphrase in title"
 msgstr ""
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Keyword"
 msgstr ""
 
-#: includes/admin.php:281
+#: includes/admin.php:285
 msgid "Keyword research"
 msgstr ""
 
-#: includes/admin.php:73
+#: includes/admin.php:75 includes/help.php:14
 msgid "Keywords"
 msgstr ""
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Keywords / tags"
 msgstr ""
 
@@ -569,27 +765,21 @@ msgid ""
 "resposta gerada."
 msgstr ""
 
-#: includes/admin.php:74
+#: includes/help.php:189
+msgid "Learn more"
+msgstr ""
+
+#: includes/help.php:189
 #, php-format, python-format
-msgid "Leave blank for the title template. Supports %%title%%, %%sitename%% and %%sep%%."
+msgid "Learn more about %s (opens in a new tab)"
 msgstr ""
 
-#: includes/admin.php:266
+#: includes/help.php:86
 msgid ""
-"Leave blank to keep the saved key. You can instead define NUPSG_OPENSEO_API_KEY in wp-config.php."
-" Keys are never sent to the browser. Changing the endpoint clears the stored key."
-msgstr ""
-
-#: includes/admin.php:103
-msgid "Leave blank to use the WordPress canonical URL."
-msgstr ""
-
-#: includes/admin.php:75
-msgid "Leave blank to use the excerpt or article introduction."
-msgstr ""
-
-#: includes/admin.php:85
-msgid "Leave blank to use the featured image."
+"Leave unchecked for articles intended to appear in search. Checking this requests noindex and "
+"removes the article from our sitemap and llms.txt. The article remains accessible through its "
+"URL; use WordPress visibility controls for private content. This does not immediately remove an "
+"existing search result."
 msgstr ""
 
 #: includes/geo-analysis.php:253
@@ -598,12 +788,19 @@ msgid ""
 " isolada."
 msgstr ""
 
-#: includes/importer.php:188
+#: includes/help.php:89 includes/importer.php:188
 msgid "Link following"
 msgstr ""
 
 #: includes/analysis.php:51
 msgid "Link to relevant coverage elsewhere on this site."
+msgstr ""
+
+#: includes/help.php:16
+msgid ""
+"List topics that actually appear in the article. These feed article structured data and social "
+"publishing defaults. They do not replace the focus keyphrase and are not output as search-engine "
+"meta keywords. Leave blank to omit this topic list."
 msgstr ""
 
 #: includes/geo-analysis.php:461
@@ -614,41 +811,51 @@ msgstr ""
 msgid "Listas ou tabelas presentes — formatos que os modelos extraem quase sem perdas."
 msgstr ""
 
-#: includes/admin.php:268
-msgid ""
-"Lists up to 100 public, indexable articles. This experimental format does not guarantee AI "
-"indexing or citations."
-msgstr ""
-
-#: includes/admin.php:66
+#: includes/admin.php:68
 msgid "Local editorial checks. Scores are guidance, not measured rankings or AI citations."
 msgstr ""
 
-#: includes/admin.php:220
+#: includes/admin.php:222
 msgid "Managed by this plugin"
 msgstr ""
 
-#: includes/admin.php:75 includes/analysis.php:44 includes/importer.php:187
+#: includes/admin.php:77 includes/analysis.php:44 includes/help.php:24 includes/importer.php:187
 msgid "Meta description"
 msgstr ""
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Monthly volume"
 msgstr ""
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Needs attention"
 msgstr ""
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Needs improvement"
 msgstr ""
 
-#: includes/admin.php:87
+#: includes/admin.php:89 includes/help.php:99
 msgid "Network"
 msgstr ""
 
-#: includes/admin.php:230
+#: includes/help.php:59
+msgid "Network description"
+msgstr ""
+
+#: includes/help.php:64
+msgid "Network image"
+msgstr ""
+
+#: includes/help.php:74
+msgid "Network keywords / tags"
+msgstr ""
+
+#: includes/help.php:54
+msgid "Network title"
+msgstr ""
+
+#: includes/admin.php:232
 msgid "No articles yet."
 msgstr ""
 
@@ -656,7 +863,7 @@ msgstr ""
 msgid "Nomeie a instituição por extenso e as pessoas com nome completo e cargo."
 msgstr ""
 
-#: includes/admin.php:146
+#: includes/admin.php:148
 msgid "Not analyzed"
 msgstr ""
 
@@ -666,21 +873,26 @@ msgid ""
 "advanced robots rules, and Yoast scores. Yoast remains active until you deactivate it yourself."
 msgstr ""
 
+#. Plugin Name of the plugin
+#: noticiasup-seo-geo.php:3
+msgid "Notícias U.Porto SEO + GEO"
+msgstr ""
+
 #: includes/geo-analysis.php:134
 msgid ""
 "O lead responde de forma auto-suficiente. Confirme que faz sentido lido isoladamente, sem o "
 "título."
 msgstr ""
 
-#: includes/admin.php:257
+#: includes/admin.php:260 includes/help.php:154
 msgid "OpenSEO API key"
 msgstr ""
 
-#: includes/admin.php:255
+#: includes/admin.php:258 includes/help.php:144
 msgid "OpenSEO MCP endpoint"
 msgstr ""
 
-#: includes/admin.php:256
+#: includes/admin.php:259 includes/help.php:149
 msgid "OpenSEO project ID"
 msgstr ""
 
@@ -705,26 +917,24 @@ msgstr ""
 msgid "OpenSEO returned an invalid, incomplete or oversized MCP response."
 msgstr ""
 
-#: includes/admin.php:79
-msgid ""
-"Optional factual summary, shown to readers above the article as “Em resumo” and included in "
-"article structured data. It is not generated automatically."
-msgstr ""
-
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "Optional research"
 msgstr ""
 
-#: includes/admin.php:253
+#: includes/admin.php:256 includes/help.php:134
 msgid "Output structured data (JSON-LD)"
 msgstr ""
 
-#: includes/admin.php:205
+#: includes/admin.php:207
 msgid "Overview"
 msgstr ""
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Passed"
+msgstr ""
+
+#: includes/help.php:115
+msgid "Paste the full public URL of the publisher’s logo image."
 msgstr ""
 
 #: includes/importer.php:209
@@ -735,11 +945,16 @@ msgstr ""
 msgid "Paused. You can resume here, even after reloading the page."
 msgstr ""
 
-#: includes/admin.php:87
+#. Author of the plugin
+#: noticiasup-seo-geo.php:8
+msgid "Pedro Candeias"
+msgstr ""
+
+#: includes/admin.php:89
 msgid "Per-network details"
 msgstr ""
 
-#: includes/admin.php:221
+#: includes/admin.php:223
 msgid "Portuguese model from noticiasupv3"
 msgstr ""
 
@@ -765,23 +980,27 @@ msgstr ""
 msgid "Previewing Yoast data…"
 msgstr ""
 
-#: includes/admin.php:254
+#: includes/admin.php:257 includes/help.php:139
 msgid "Publish optional llms.txt article index"
 msgstr ""
 
-#: includes/admin.php:249
+#: includes/admin.php:252 includes/help.php:114
 msgid "Publisher logo URL"
 msgstr ""
 
-#: includes/admin.php:248
+#: includes/admin.php:251 includes/help.php:109
 msgid "Publisher name"
 msgstr ""
 
-#: includes/admin.php:46
+#: includes/help.php:104
+msgid "Publishing details"
+msgstr ""
+
+#: includes/admin.php:48
 msgid "Publishing details copied."
 msgstr ""
 
-#: includes/admin.php:101
+#: includes/admin.php:103
 msgid "Publishing details · includes defaults"
 msgstr ""
 
@@ -805,23 +1024,27 @@ msgid ""
 "motores generativos comparam a pergunta do utilizador com estes subtítulos."
 msgstr ""
 
-#: includes/admin.php:111
+#: includes/admin.php:113
 msgid "Refresh analysis"
 msgstr ""
 
-#: includes/admin.php:266
+#: includes/admin.php:271 includes/help.php:159
 msgid "Remove stored key"
 msgstr ""
 
-#: includes/admin.php:38
+#: includes/admin.php:40
 msgid "Request failed. Please try again."
 msgstr ""
 
-#: includes/admin.php:277
+#: includes/admin.php:281
 msgid "Research behind your stories"
 msgstr ""
 
-#: includes/admin.php:281
+#: includes/help.php:169
+msgid "Research credit acknowledgement"
+msgstr ""
+
+#: includes/admin.php:285
 msgid "Research keyword"
 msgstr ""
 
@@ -833,11 +1056,11 @@ msgstr ""
 msgid "Resume"
 msgstr ""
 
-#: includes/admin.php:67
+#: includes/admin.php:69
 msgid "SEO and GEO"
 msgstr ""
 
-#: includes/admin.php:277
+#: includes/admin.php:281
 msgid ""
 "SEO and GEO analysis work entirely within WordPress, without an OpenSEO instance or API key. This"
 " optional research connector uses a separate hosted or self-hosted OpenSEO instance configured in"
@@ -845,11 +1068,11 @@ msgid ""
 "market and language settings apply."
 msgstr ""
 
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "SEO and GEO work without this connection"
 msgstr ""
 
-#: includes/admin.php:74 includes/importer.php:187
+#: includes/admin.php:76 includes/help.php:19 includes/importer.php:187
 msgid "SEO title"
 msgstr ""
 
@@ -861,19 +1084,19 @@ msgstr ""
 msgid "Save an OpenSEO API key in Settings first."
 msgstr ""
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "Saved keywords"
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Scan all articles"
 msgstr ""
 
-#: includes/admin.php:39
+#: includes/admin.php:41
 msgid "Scan complete. Reload to see updated scores."
 msgstr ""
 
-#: includes/admin.php:40
+#: includes/admin.php:42
 msgid "Scan stopped. You can resume it."
 msgstr ""
 
@@ -881,15 +1104,15 @@ msgstr ""
 msgid "Schema type has no matching plugin field."
 msgstr ""
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Search"
 msgstr ""
 
-#: includes/admin.php:246
+#: includes/admin.php:249
 msgid "Search appearance"
 msgstr ""
 
-#: includes/admin.php:220
+#: includes/admin.php:222
 msgid "Search essentials"
 msgstr ""
 
@@ -897,17 +1120,18 @@ msgstr ""
 msgid "Search indexing"
 msgstr ""
 
-#: includes/admin.php:233
+#: includes/admin.php:235
 msgid "Search indexing is disabled in WordPress Reading settings. llms.txt is also disabled."
 msgstr ""
 
+#. Description of the plugin
 #: noticiasup-seo-geo.php:4
 msgid ""
 "Search metadata, editorial SEO and GEO analysis, structured data and OpenSEO research for "
 "Notícias U.Porto."
 msgstr ""
 
-#: includes/admin.php:76
+#: includes/admin.php:78
 msgid "Search preview · approximate"
 msgstr ""
 
@@ -919,19 +1143,41 @@ msgstr ""
 msgid "Secções de tamanho extraível"
 msgstr ""
 
-#: includes/admin.php:281
+#: includes/admin.php:285 includes/help.php:164
 msgid "Seed keyword"
+msgstr ""
+
+#: includes/help.php:66
+msgid ""
+"Select a media-library image or paste a full public image URL. Facebook controls the shared Open "
+"Graph image and X its own card image. Other network images are publishing references; upload the "
+"chosen file when publishing there. Clearing the field does not delete the image."
 msgstr ""
 
 #: includes/openseo.php:11
 msgid "Select a project ID in Settings first. Test the connection to list projects."
 msgstr ""
 
-#: includes/admin.php:47
+#: includes/admin.php:49
 msgid "Select and copy the publishing details below."
 msgstr ""
 
-#: includes/admin.php:125
+#: includes/help.php:160
+msgid "Select and save settings to remove the key stored by this plugin."
+msgstr ""
+
+#: includes/help.php:85
+msgid "Select only when this article should be excluded from search indexing and the sitemap."
+msgstr ""
+
+#: includes/help.php:71
+msgid ""
+"Select the image you intend to use as the video thumbnail. This plugin stores its URL as a "
+"publishing reference; you still need to upload the file in YouTube when publishing or editing the"
+" video. Saving this field does not change an existing video."
+msgstr ""
+
+#: includes/admin.php:127
 msgid "Selected social image"
 msgstr ""
 
@@ -975,51 +1221,69 @@ msgstr ""
 msgid "Sem texto para analisar."
 msgstr ""
 
-#: includes/admin.php:205
+#: includes/help.php:50
+msgid ""
+"Separate common topics or hashtags with commas. Blank uses the article keywords or focus "
+"keyphrase."
+msgstr ""
+
+#: includes/help.php:15
+msgid "Separate the article topics with commas, for example: science, Porto, scholarships."
+msgstr ""
+
+#: includes/help.php:75
+msgid "Separate this network’s topics or tags with commas. Blank uses the common keywords."
+msgstr ""
+
+#: includes/help.php:35
+msgid "Set a common title for social sharing. Blank uses the SEO title."
+msgstr ""
+
+#: includes/admin.php:207
 msgid "Settings"
 msgstr ""
 
-#: includes/admin.php:82
+#: includes/admin.php:84
 msgid "Shared defaults"
 msgstr ""
 
-#: includes/admin.php:250
+#: includes/admin.php:253 includes/help.php:119
 msgid "Site description"
 msgstr ""
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Social"
 msgstr ""
 
-#: includes/admin.php:84 includes/importer.php:189
+#: includes/admin.php:86 includes/help.php:39 includes/importer.php:189
 msgid "Social description"
 msgstr ""
 
-#: includes/admin.php:85 includes/importer.php:189
+#: includes/admin.php:87 includes/help.php:44 includes/importer.php:189
 msgid "Social image URL"
 msgstr ""
 
-#: includes/admin.php:86
+#: includes/admin.php:88 includes/help.php:49
 msgid "Social keywords"
 msgstr ""
 
-#: includes/admin.php:83 includes/importer.php:189
+#: includes/admin.php:85 includes/help.php:34 includes/importer.php:189
 msgid "Social title"
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Status"
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Stop scan"
 msgstr ""
 
-#: includes/admin.php:107 includes/importer.php:191
+#: includes/admin.php:109 includes/help.php:94 includes/importer.php:191
 msgid "Structured data type"
 msgstr ""
 
-#: includes/admin.php:236
+#: includes/admin.php:239
 msgid ""
 "Submit this sitemap index URL in Google Search Console. It updates automatically when content "
 "changes."
@@ -1027,6 +1291,10 @@ msgstr ""
 
 #: includes/geo-analysis.php:431
 msgid "Subtítulos em forma de pergunta"
+msgstr ""
+
+#: includes/help.php:25
+msgid "Summarise the article in a short sentence or two. Blank uses the excerpt or introduction."
 msgstr ""
 
 #: includes/importer.php:208
@@ -1048,7 +1316,7 @@ msgstr ""
 msgid "Templates resolved to text"
 msgstr ""
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "Test connection / list projects"
 msgstr ""
 
@@ -1056,35 +1324,70 @@ msgstr ""
 msgid "Texto alternativo nas imagens"
 msgstr ""
 
-#: includes/admin.php:80
+#: includes/admin.php:82
 msgid ""
 "The 12 GEO checks use the article text, title and excerpt, following noticiasupv3’s Portuguese "
 "editorial model."
 msgstr ""
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid ""
 "The 25 most recently updated articles. Scores refresh when articles are saved. Scan to score "
 "older content; this runs locally in batches of 20."
+msgstr ""
+
+#: includes/help.php:195
+msgid ""
+"The examples are illustrative: replace names, dates and facts with those of your article. Save or"
+" update your article after editing. When another SEO plugin is active, it may retain control of "
+"the public metadata."
 msgstr ""
 
 #: includes/importer.php:163
 msgid "The import changed in another tab. Reload this page."
 msgstr ""
 
-#: includes/admin.php:94
+#: includes/help.php:136
+msgid ""
+"The plugin adds machine-readable JSON-LD using the saved article and publisher details. The per-"
+"article structured data type controls the article node. It does not change the visible article. "
+"When a recognised SEO plugin is active, that plugin retains ownership of structured data."
+msgstr ""
+
+#: includes/help.php:91
+msgid ""
+"This applies a page-level instruction asking crawlers not to follow the article’s links. It does "
+"not stop visitors from clicking links and does not exclude the article from the sitemap. If only "
+"one link needs a specific relationship, edit that link in the article instead."
+msgstr ""
+
+#: includes/help.php:171
+msgid ""
+"This checkbox enables a research request that can consume credits. Checking it alone does not "
+"start a request; use Research keyword to proceed. It is unrelated to the free local SEO and GEO "
+"analysis in the article editor."
+msgstr ""
+
+#: includes/help.php:106
+msgid ""
+"This read-only preview includes network values and any shared or article defaults used for blank "
+"fields. Copy publishing details copies text and the image URL, not the image file. It does not "
+"post to the network or upload a YouTube video."
+msgstr ""
+
+#: includes/admin.php:96
 msgid "Thumbnail URL"
 msgstr ""
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Title"
 msgstr ""
 
-#: includes/admin.php:252
+#: includes/admin.php:255 includes/help.php:129
 msgid "Title separator"
 msgstr ""
 
-#: includes/admin.php:251
+#: includes/admin.php:254 includes/help.php:124
 msgid "Title template"
 msgstr ""
 
@@ -1118,31 +1421,104 @@ msgstr ""
 msgid "Unsupported OpenSEO operation."
 msgstr ""
 
+#: includes/help.php:46
+msgid ""
+"Use Choose image to select a media-library image, or paste its full public URL. Priority is: "
+"network image, shared social image, then featured image. This field does not replace the featured"
+" image of the article. Clearing it restores the fallback; it does not delete the media file."
+msgstr ""
+
+#: includes/help.php:81
+msgid ""
+"Use a complete URL, such as https://example.org/original-article/, when this article duplicates "
+"content whose preferred version is elsewhere. Blank uses the article’s own URL. An alternative "
+"canonical excludes this article from our sitemap. It does not redirect visitors or hide the "
+"article."
+msgstr ""
+
 #: includes/analysis.php:49
 msgid "Use a concise slug describing the subject. Changing a published URL requires a redirect."
+msgstr ""
+
+#: includes/help.php:166
+msgid ""
+"Use a short phrase that describes the research topic. The optional OpenSEO service uses this seed"
+" and the configured project to research related keywords. Clicking Research keyword sends this "
+"phrase, not the article body, to the configured service."
+msgstr ""
+
+#: includes/help.php:11
+msgid ""
+"Use a specific phrase a reader might search for, such as “U.Porto research grants”. It guides the"
+" local SEO checks; it is not published as a meta keywords tag. If left blank, the keyphrase "
+"checks will flag missing information."
 msgstr ""
 
 #: includes/settings.php:51
 msgid "Use an HTTPS MCP endpoint without credentials, query parameters or fragments."
 msgstr ""
 
+#: includes/help.php:76
+msgid ""
+"Use terms relevant to the specific publication. Example: “university, research, Porto”. This list"
+" is included in Copy publishing details; it is not sent to a network automatically. For YouTube, "
+"enter the relevant terms as video tags when publishing. If common keywords are also blank, "
+"article keywords or the focus keyphrase are used."
+msgstr ""
+
+#: includes/help.php:146
+msgid ""
+"Use the MCP endpoint supplied by your hosted or self-hosted OpenSEO instance. Do not include a "
+"key in the URL. Changing this address clears the stored key. Local SEO, GEO and sitemaps work "
+"without this connection; you do not need an OpenSEO instance for those features."
+msgstr ""
+
+#: includes/help.php:156
+msgid ""
+"Use the credential issued by your OpenSEO instance. The saved value is not displayed in this "
+"form. You can instead configure NUPSG_OPENSEO_API_KEY in wp-config.php. Changing the endpoint "
+"clears the stored key. Local analysis and sitemaps need no API key."
+msgstr ""
+
 #: includes/analysis.php:46
 msgid "Use the keyphrase naturally in the SEO title."
 msgstr ""
 
-#: includes/admin.php:45
+#: includes/help.php:61
+msgid ""
+"Use the tone and detail appropriate to the publication. Facebook and X affect their link preview "
+"metadata. Descriptions for other networks are saved for manual publishing. For YouTube, copy the "
+"description to the video when uploading or editing it."
+msgstr ""
+
+#: includes/admin.php:47
 msgid "Use this image"
+msgstr ""
+
+#: includes/help.php:161
+msgid ""
+"Use this to disconnect the stored credential. Leaving it unchecked preserves the existing key "
+"when the key field is blank. This does not remove a key defined through NUPSG_OPENSEO_API_KEY in "
+"wp-config.php; that configuration must be edited separately."
 msgstr ""
 
 #: includes/importer.php:199
 msgid "Uses a Yoast post-type indexing default; review site settings."
 msgstr ""
 
+#: includes/help.php:80
+msgid "Usually leave blank. Fill only to identify another preferred URL for this content."
+msgstr ""
+
+#: includes/help.php:90
+msgid "Usually leave unchecked. Select to request nofollow for links on this article."
+msgstr ""
+
 #: includes/importer.php:202
 msgid "Value is invalid or empty after sanitization."
 msgstr ""
 
-#: includes/admin.php:236
+#: includes/admin.php:238
 msgid "View XML sitemap"
 msgstr ""
 
@@ -1150,12 +1526,46 @@ msgstr ""
 msgid "Vários subtítulos em forma de pergunta — é assim que casam com o que o leitor escreve no motor."
 msgstr ""
 
-#: includes/admin.php:37
+#: includes/help.php:141
+msgid ""
+"When enabled, /llms.txt lists recent article links and short descriptions. It excludes private, "
+"password-protected and noindex articles, and is disabled when WordPress search visibility is off."
+" This experimental format does not guarantee AI indexing or citations. It is separate from the "
+"XML sitemap."
+msgstr ""
+
+#: includes/help.php:131
+#, python-format
+msgid ""
+"With the standard template, “–” produces “Article title – Site name”. The separator only appears "
+"where %%sep%% is used. Leave blank to remove the separator character from those titles."
+msgstr ""
+
+#: includes/admin.php:39
 msgid "Working…"
+msgstr ""
+
+#: includes/help.php:20
+msgid "Write a clear search title, or leave blank to use the title template."
+msgstr ""
+
+#: includes/help.php:40
+msgid "Write a common sharing description. Blank uses the article meta description or excerpt."
+msgstr ""
+
+#: includes/help.php:30
+msgid "Write a factual summary that can be understood on its own. It will be visible above the article."
 msgstr ""
 
 #: includes/analysis.php:44
 msgid "Write a useful summary of about 100–160 characters."
+msgstr ""
+
+#: includes/help.php:36
+msgid ""
+"Write the title you want to reuse across networks, for example: “New research opportunities at "
+"U.Porto”. A title entered for an individual network takes priority. Save or update the article to"
+" keep your changes."
 msgstr ""
 
 #: includes/importer.php:190
@@ -1170,16 +1580,25 @@ msgstr ""
 msgid "X title"
 msgstr ""
 
-#: includes/admin.php:164
+#: includes/admin.php:166
 msgid "You cannot edit this article."
 msgstr ""
 
-#: includes/admin.php:42
+#: includes/help.php:69
+msgid "YouTube thumbnail"
+msgstr ""
+
+#: includes/admin.php:44
 msgid "article processed"
 msgstr ""
 
-#: includes/admin.php:41
+#: includes/admin.php:43
 msgid "articles processed"
+msgstr ""
+
+#. Author URI of the plugin
+#: noticiasup-seo-geo.php:9
+msgid "https://pedrocandeias.net"
 msgstr ""
 
 #: includes/geo-analysis.php:191
@@ -1197,6 +1616,6 @@ msgstr ""
 msgid "título %1$d car., resumo %2$d car."
 msgstr ""
 
-#: includes/admin.php:131
+#: includes/admin.php:133
 msgid "words"
 msgstr ""

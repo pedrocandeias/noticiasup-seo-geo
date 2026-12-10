@@ -5,6 +5,7 @@ final class NUPSG_Admin {
     public static function boot() {
         add_action( 'admin_menu', static function () {
             add_menu_page( 'Notícias U.Porto SEO + GEO', 'SEO + GEO', 'manage_options', 'nupsg', array( __CLASS__, 'page' ), 'dashicons-chart-area', 80 );
+            add_submenu_page( 'nupsg', __( 'Field guide', 'noticiasup-seo-geo' ), __( 'Field guide', 'noticiasup-seo-geo' ), 'edit_posts', 'nupsg-help', array( 'NUPSG_Help', 'page' ) );
         } );
         add_action( 'add_meta_boxes', static function () {
             foreach ( NUPSG_Settings::post_types() as $type ) {
@@ -24,7 +25,8 @@ final class NUPSG_Admin {
         $editor = in_array( $hook, array( 'post.php', 'post-new.php' ), true ) && $screen && in_array( $screen->post_type, NUPSG_Settings::post_types(), true );
         $dashboard = 'toplevel_page_nupsg' === $hook;
         $list = 'edit.php' === $hook;
-        if ( ! $editor && ! $dashboard && ! $list ) { return; }
+        $help = false !== strpos( $hook, '_page_nupsg-help' );
+        if ( ! $editor && ! $dashboard && ! $list && ! $help ) { return; }
         if ( $editor ) { wp_enqueue_media(); }
         wp_enqueue_style( 'nupsg', NUPSG_URL . 'assets/admin.css', array(), NUPSG_VERSION );
         if ( ! $editor && ! $dashboard ) { return; }
@@ -70,25 +72,25 @@ final class NUPSG_Admin {
         }
         echo '</div><section role="tabpanel" id="nupsg-panel-search" aria-labelledby="nupsg-tab-search">';
         self::field( $post, 'keyword', __( 'Focus keyphrase', 'noticiasup-seo-geo' ) );
-        self::field( $post, 'keywords', __( 'Keywords', 'noticiasup-seo-geo' ), __( 'Comma-separated topics for article structured data and social publishing defaults. The focus keyphrase above controls SEO analysis.', 'noticiasup-seo-geo' ) );
-        self::field( $post, 'title', __( 'SEO title', 'noticiasup-seo-geo' ), __( 'Leave blank for the title template. Supports %%title%%, %%sitename%% and %%sep%%.', 'noticiasup-seo-geo' ) );
-        self::field( $post, 'description', __( 'Meta description', 'noticiasup-seo-geo' ), __( 'Leave blank to use the excerpt or article introduction.', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'keywords', __( 'Keywords', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'title', __( 'SEO title', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'description', __( 'Meta description', 'noticiasup-seo-geo' ) );
         echo '<div class="nupsg-preview"><small>' . esc_html__( 'Search preview · approximate', 'noticiasup-seo-geo' ) . '</small><div class="nupsg-preview-url">' . esc_html( get_permalink( $post ) ) . '</div><div id="nupsg-preview-title">' . esc_html( $report['preview']['title'] ) . '</div><p id="nupsg-preview-description">' . esc_html( $report['preview']['description'] ) . '</p></div>';
         echo '<div id="nupsg-seo-report">' . self::report( $report['seo'], 'SEO' ) . '</div></section>';
         echo '<section role="tabpanel" id="nupsg-panel-geo" aria-labelledby="nupsg-tab-geo" hidden>';
-        self::field( $post, 'summary', __( 'Answer summary', 'noticiasup-seo-geo' ), __( 'Optional factual summary, shown to readers above the article as “Em resumo” and included in article structured data. It is not generated automatically.', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'summary', __( 'Answer summary', 'noticiasup-seo-geo' ) );
         echo '<p class="description">' . esc_html__( 'The 12 GEO checks use the article text, title and excerpt, following noticiasupv3’s Portuguese editorial model.', 'noticiasup-seo-geo' ) . '</p><div id="nupsg-geo-report">' . self::report( $report['geo'], 'GEO' ) . '</div></section>';
         echo '<section role="tabpanel" id="nupsg-panel-social" aria-labelledby="nupsg-tab-social" hidden>';
         echo '<h3>' . esc_html__( 'Shared defaults', 'noticiasup-seo-geo' ) . '</h3><p class="description">' . esc_html__( 'Blank network fields use these defaults, then the SEO title, description, featured image and keywords. Save or update the article to keep your changes.', 'noticiasup-seo-geo' ) . '</p>';
         self::field( $post, 'social_title', __( 'Social title', 'noticiasup-seo-geo' ) );
         self::field( $post, 'social_description', __( 'Social description', 'noticiasup-seo-geo' ) );
-        self::field( $post, 'social_image', __( 'Social image URL', 'noticiasup-seo-geo' ), __( 'Leave blank to use the featured image.', 'noticiasup-seo-geo' ) );
-        self::field( $post, 'social_keywords', __( 'Social keywords', 'noticiasup-seo-geo' ), __( 'Comma-separated topics or hashtags for publishing. These are not added as search-engine meta keywords.', 'noticiasup-seo-geo' ) );
-        echo '<h3>' . esc_html__( 'Per-network details', 'noticiasup-seo-geo' ) . '</h3><p><label for="nupsg-network">' . esc_html__( 'Network', 'noticiasup-seo-geo' ) . '</label> <select id="nupsg-network">';
+        self::field( $post, 'social_image', __( 'Social image URL', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'social_keywords', __( 'Social keywords', 'noticiasup-seo-geo' ) );
+        echo '<h3>' . esc_html__( 'Per-network details', 'noticiasup-seo-geo' ) . '</h3><p><label for="nupsg-network">' . esc_html__( 'Network', 'noticiasup-seo-geo' ) . '</label> <select id="nupsg-network" aria-describedby="nupsg-help-network">';
         foreach ( NUPSG_Social::networks() as $network => $label ) {
             echo '<option value="' . esc_attr( $network ) . '">' . esc_html( $label ) . '</option>';
         }
-        echo '</select></p><p class="description">' . esc_html__( 'Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X has separate card tags. The remaining profiles are publishing details to copy into each network; they do not change that network automatically. YouTube details apply to a video only when entered during publishing.', 'noticiasup-seo-geo' ) . '</p>';
+        echo '</select>' . NUPSG_Help::hint( 'network', 'nupsg-help-network' ) . '</p><p class="description">' . esc_html__( 'Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X has separate card tags. The remaining profiles are publishing details to copy into each network; they do not change that network automatically. YouTube details apply to a video only when entered during publishing.', 'noticiasup-seo-geo' ) . '</p>';
         foreach ( NUPSG_Social::networks() as $network => $label ) {
             echo '<fieldset class="nupsg-network" data-network="' . esc_attr( $network ) . '"' . ( 'facebook' === $network ? '' : ' hidden' ) . '><legend>' . esc_html( $label ) . '</legend>';
             foreach ( array( 'title' => __( 'Title', 'noticiasup-seo-geo' ), 'description' => __( 'Description', 'noticiasup-seo-geo' ), 'image' => 'youtube' === $network ? __( 'Thumbnail URL', 'noticiasup-seo-geo' ) : __( 'Image URL', 'noticiasup-seo-geo' ), 'keywords' => __( 'Keywords / tags', 'noticiasup-seo-geo' ) ) as $field => $label ) {
@@ -98,29 +100,29 @@ final class NUPSG_Admin {
         }
         $base = NUPSG_Frontend::data( $post );
         $fallback = array( 'title' => $base['title'], 'description' => NUPSG_Frontend::plain_description( $post->post_excerpt ?: $post->post_content ), 'image' => get_the_post_thumbnail_url( $post, 'full' ) ?: '' );
-        echo '<div class="nupsg-publishing" data-fallback="' . esc_attr( wp_json_encode( $fallback ) ) . '"><label for="nupsg-publishing-details">' . esc_html__( 'Publishing details · includes defaults', 'noticiasup-seo-geo' ) . '</label><textarea id="nupsg-publishing-details" class="widefat" rows="7" readonly></textarea><p><button type="button" class="button" id="nupsg-copy-social">' . esc_html__( 'Copy publishing details', 'noticiasup-seo-geo' ) . '</button> <span id="nupsg-copy-status" role="status" aria-live="polite"></span></p></div>';
+        echo '<div class="nupsg-publishing" data-fallback="' . esc_attr( wp_json_encode( $fallback ) ) . '"><label for="nupsg-publishing-details">' . esc_html__( 'Publishing details · includes defaults', 'noticiasup-seo-geo' ) . '</label><textarea id="nupsg-publishing-details" aria-describedby="nupsg-help-publishing" class="widefat" rows="7" readonly></textarea>' . NUPSG_Help::hint( 'publishing', 'nupsg-help-publishing' ) . '<p><button type="button" class="button" id="nupsg-copy-social">' . esc_html__( 'Copy publishing details', 'noticiasup-seo-geo' ) . '</button> <span id="nupsg-copy-status" role="status" aria-live="polite"></span></p></div>';
         echo '</section><section role="tabpanel" id="nupsg-panel-advanced" aria-labelledby="nupsg-tab-advanced" hidden>';
-        self::field( $post, 'canonical', __( 'Canonical URL', 'noticiasup-seo-geo' ), __( 'Leave blank to use the WordPress canonical URL.', 'noticiasup-seo-geo' ) );
+        self::field( $post, 'canonical', __( 'Canonical URL', 'noticiasup-seo-geo' ) );
         foreach ( array( 'noindex' => __( 'Exclude this article from search indexing and the sitemap', 'noticiasup-seo-geo' ), 'nofollow' => __( 'Ask crawlers not to follow links on this article', 'noticiasup-seo-geo' ) ) as $name => $label ) {
-            echo '<p><label><input type="checkbox" name="nupsg[' . esc_attr( $name ) . ']" value="1" ' . checked( (bool) NUPSG_Meta::get( $post->ID, $name ), true, false ) . '> ' . esc_html( $label ) . '</label></p>';
+            echo '<p><label><input type="checkbox" aria-describedby="nupsg-help-' . esc_attr( $name ) . '" name="nupsg[' . esc_attr( $name ) . ']" value="1" ' . checked( (bool) NUPSG_Meta::get( $post->ID, $name ), true, false ) . '> ' . esc_html( $label ) . '</label>' . NUPSG_Help::hint( $name, 'nupsg-help-' . $name ) . '</p>';
         }
-        echo '<p><label for="nupsg-schema_type">' . esc_html__( 'Structured data type', 'noticiasup-seo-geo' ) . '</label><br><select id="nupsg-schema_type" name="nupsg[schema_type]">';
+        echo '<p><label for="nupsg-schema_type">' . esc_html__( 'Structured data type', 'noticiasup-seo-geo' ) . '</label><br><select id="nupsg-schema_type" aria-describedby="nupsg-help-schema_type" name="nupsg[schema_type]">';
         foreach ( array( '' => __( 'Automatic', 'noticiasup-seo-geo' ), 'NewsArticle' => 'NewsArticle', 'Article' => 'Article', 'WebPage' => 'WebPage' ) as $value => $label ) {
             echo '<option value="' . esc_attr( $value ) . '" ' . selected( NUPSG_Meta::get( $post->ID, 'schema_type' ), $value, false ) . '>' . esc_html( $label ) . '</option>';
         }
-        echo '</select></p></section><p><button type="button" class="button" id="nupsg-refresh">' . esc_html__( 'Refresh analysis', 'noticiasup-seo-geo' ) . '</button> <span id="nupsg-analysis-status" role="status" aria-live="polite"></span></p></div>';
+        echo '</select>' . NUPSG_Help::hint( 'schema_type', 'nupsg-help-schema_type' ) . '</p></section><p><button type="button" class="button" id="nupsg-refresh">' . esc_html__( 'Refresh analysis', 'noticiasup-seo-geo' ) . '</button> <span id="nupsg-analysis-status" role="status" aria-live="polite"></span></p></div>';
     }
 
-    private static function field( $post, $name, $label, $hint = '' ) {
+    private static function field( $post, $name, $label ) {
         $value = NUPSG_Meta::get( $post->ID, $name );
         $kind = NUPSG_Meta::fields()[ $name ];
         echo '<p class="nupsg-field"><label for="nupsg-' . esc_attr( $name ) . '">' . esc_html( $label ) . '</label>';
         if ( 'textarea' === $kind ) {
-            echo '<textarea rows="3" class="widefat" id="nupsg-' . esc_attr( $name ) . '" name="nupsg[' . esc_attr( $name ) . ']">' . esc_textarea( $value ) . '</textarea>';
+            echo '<textarea rows="3" class="widefat" id="nupsg-' . esc_attr( $name ) . '" aria-describedby="nupsg-help-' . esc_attr( $name ) . '" name="nupsg[' . esc_attr( $name ) . ']">' . esc_textarea( $value ) . '</textarea>';
         } else {
-            echo '<input type="' . ( 'url' === $kind ? 'url' : 'text' ) . '" class="widefat" id="nupsg-' . esc_attr( $name ) . '" name="nupsg[' . esc_attr( $name ) . ']" value="' . esc_attr( $value ) . '">';
+            echo '<input type="' . ( 'url' === $kind ? 'url' : 'text' ) . '" class="widefat" id="nupsg-' . esc_attr( $name ) . '" aria-describedby="nupsg-help-' . esc_attr( $name ) . '" name="nupsg[' . esc_attr( $name ) . ']" value="' . esc_attr( $value ) . '">';
         }
-        if ( $hint ) { echo '<span class="description">' . esc_html( $hint ) . '</span>'; }
+        echo NUPSG_Help::hint( $name, 'nupsg-help-' . $name );
         if ( 'url' === $kind && 0 === strpos( $name, 'social_' ) && '_image' === substr( $name, -6 ) ) {
             echo '<span class="nupsg-image-actions"><button type="button" class="button nupsg-choose-image" data-field="nupsg-' . esc_attr( $name ) . '">' . esc_html__( 'Choose image', 'noticiasup-seo-geo' ) . '</button> <button type="button" class="button nupsg-clear-image" data-field="nupsg-' . esc_attr( $name ) . '">' . esc_html__( 'Clear override', 'noticiasup-seo-geo' ) . '</button></span><img class="nupsg-image-preview" alt="' . esc_attr__( 'Selected social image', 'noticiasup-seo-geo' ) . '"' . ( $value ? ' src="' . esc_url( $value ) . '"' : ' hidden' ) . '>';
         }
@@ -259,14 +261,15 @@ final class NUPSG_Admin {
         );
         foreach ( $fields as $key => $field ) {
             $value = NUPSG_Settings::get( $key );
-            echo '<tr><th scope="row"><label for="setting-' . esc_attr( $key ) . '">' . esc_html( $field[0] ) . '</label></th><td><input id="setting-' . esc_attr( $key ) . '" type="' . esc_attr( $field[1] ) . '" name="nupsg_settings[' . esc_attr( $key ) . ']" ';
+            echo '<tr><th scope="row"><label for="setting-' . esc_attr( $key ) . '">' . esc_html( $field[0] ) . '</label></th><td><input id="setting-' . esc_attr( $key ) . '" aria-describedby="nupsg-help-setting-' . esc_attr( $key ) . '" type="' . esc_attr( $field[1] ) . '" name="nupsg_settings[' . esc_attr( $key ) . ']" ';
             if ( 'checkbox' === $field[1] ) { echo 'value="1" ' . checked( $value, 1, false ); }
             else { echo 'class="regular-text" value="' . esc_attr( 'password' === $field[1] ? '' : $value ) . '"'; }
             if ( 'password' === $field[1] ) { echo ' autocomplete="new-password"'; }
             echo '>';
-            if ( 'openseo_key' === $key ) { echo '<p class="description">' . esc_html__( 'Leave blank to keep the saved key. You can instead define NUPSG_OPENSEO_API_KEY in wp-config.php. Keys are never sent to the browser. Changing the endpoint clears the stored key.', 'noticiasup-seo-geo' ) . '</p><label><input type="checkbox" name="nupsg_settings[clear_key]" value="1"> ' . esc_html__( 'Remove stored key', 'noticiasup-seo-geo' ) . '</label>'; }
-            if ( 'title_template' === $key ) { echo '<p class="description">%%title%% · %%sitename%% · %%sep%% · %%tagline%% · %%excerpt%%</p>'; }
-            if ( 'llms' === $key ) { echo '<p class="description">' . esc_html__( 'Lists up to 100 public, indexable articles. This experimental format does not guarantee AI indexing or citations.', 'noticiasup-seo-geo' ) . '</p>'; }
+            echo NUPSG_Help::hint( 'setting_' . $key, 'nupsg-help-setting-' . $key );
+            if ( 'openseo_key' === $key ) {
+                echo '<p><label><input type="checkbox" name="nupsg_settings[clear_key]" value="1" aria-describedby="nupsg-help-setting-clear_key"> ' . esc_html__( 'Remove stored key', 'noticiasup-seo-geo' ) . '</label>' . NUPSG_Help::hint( 'setting_clear_key', 'nupsg-help-setting-clear_key' ) . '</p>';
+            }
             echo '</td></tr>';
         }
         echo '</tbody></table>';
@@ -279,6 +282,6 @@ final class NUPSG_Admin {
         foreach ( array( 'projects' => __( 'Test connection / list projects', 'noticiasup-seo-geo' ), 'keywords' => __( 'Saved keywords', 'noticiasup-seo-geo' ), 'visibility' => __( 'AI visibility tracker', 'noticiasup-seo-geo' ), 'results' => __( 'AI visibility results', 'noticiasup-seo-geo' ) ) as $op => $label ) {
             echo '<button type="button" class="button" data-openseo="' . esc_attr( $op ) . '">' . esc_html( $label ) . '</button> ';
         }
-        echo '</div><hr><h3>' . esc_html__( 'Keyword research', 'noticiasup-seo-geo' ) . '</h3><p><label for="nupsg-seed">' . esc_html__( 'Seed keyword', 'noticiasup-seo-geo' ) . '</label><br><input type="text" id="nupsg-seed" class="regular-text" maxlength="200" placeholder="Universidade do Porto"></p><p><label><input type="checkbox" id="nupsg-paid"> ' . esc_html__( 'I understand this research uses my OpenSEO / DataForSEO credits.', 'noticiasup-seo-geo' ) . '</label></p><button type="button" class="button button-primary" data-openseo="research">' . esc_html__( 'Research keyword', 'noticiasup-seo-geo' ) . '</button><p id="nupsg-openseo-status" role="status" aria-live="polite"></p><div id="nupsg-openseo-results"></div></section>';
+        echo '</div><hr><h3>' . esc_html__( 'Keyword research', 'noticiasup-seo-geo' ) . '</h3><p><label for="nupsg-seed">' . esc_html__( 'Seed keyword', 'noticiasup-seo-geo' ) . '</label><br><input type="text" id="nupsg-seed" aria-describedby="nupsg-help-seed" class="regular-text" maxlength="200" placeholder="Universidade do Porto">' . NUPSG_Help::hint( 'seed', 'nupsg-help-seed' ) . '</p><p><label><input type="checkbox" id="nupsg-paid" aria-describedby="nupsg-help-paid"> ' . esc_html__( 'I understand this research uses my OpenSEO / DataForSEO credits.', 'noticiasup-seo-geo' ) . '</label>' . NUPSG_Help::hint( 'paid', 'nupsg-help-paid' ) . '</p><button type="button" class="button button-primary" data-openseo="research">' . esc_html__( 'Research keyword', 'noticiasup-seo-geo' ) . '</button><p id="nupsg-openseo-status" role="status" aria-live="polite"></p><div id="nupsg-openseo-results"></div></section>';
     }
 }

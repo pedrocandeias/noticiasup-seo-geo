@@ -4,7 +4,7 @@ Plugin WordPress para otimização editorial de notícias, metadados de pesquisa
 
 Desenvolvido por [Pedro Candeias](https://pedrocandeias.net). Inclui tradução em **português europeu (`pt_PT`)** e funciona sem serviços externos para todas as funcionalidades locais de SEO e GEO.
 
-**Versão:** 1.4.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
+**Versão:** 1.5.0 · **WordPress:** 6.4+ · **PHP:** 7.4+ · **Licença:** GPL-2.0-or-later
 
 ## Funcionalidades
 
@@ -41,7 +41,7 @@ cd noticiasup-seo-geo
 ./deploy.sh --output-dir ./dist
 ```
 
-Carregue `dist/noticiasup-seo-geo-1.4.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
+Carregue `dist/noticiasup-seo-geo-1.5.0.zip` em **Plugins → Adicionar novo → Carregar plugin**. O script requer Bash, PHP CLI, `zip` e `unzip`.
 
 O pacote contém a pasta `noticiasup-seo-geo/` com os ficheiros necessários à instalação. Os testes, ficheiros de desenvolvimento e pacotes anteriores ficam de fora.
 
@@ -88,6 +88,12 @@ O motor GEO foi adaptado do tema `noticiasupv3`, mantendo os 12 critérios e as 
 
 O projeto não pretende reproduzir todas as funcionalidades do Yoast: não inclui gestão de redirecionamentos, edição de metadados de taxonomias, escrita automática com IA ou integração com o Search Console.
 
+## Ajudas de preenchimento
+
+Os campos do editor, das definições e da pesquisa OpenSEO incluem uma instrução curta e uma ligação **Saber mais**. O guia integrado explica o objetivo de cada campo, dá exemplos e descreve os valores usados quando fica em branco. Inclui a prioridade das imagens, a publicação manual por rede e as opções avançadas de indexação.
+
+A ajuda abre num novo separador, na secção correspondente, para manter o formulário aberto. Está traduzida para português europeu e disponível a utilizadores com permissão para editar artigos, incluindo autores.
+
 ## Sitemaps XML
 
 Sem outro plugin SEO ativo, o plugin disponibiliza automaticamente:
@@ -121,7 +127,7 @@ As chaves guardadas nas definições não são cifradas na base de dados. Em alt
 
 ## Idiomas
 
-Inclui **Português (Portugal)**, com 272 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
+Inclui **Português (Portugal)**, com 347 textos traduzidos. O idioma segue as preferências do WordPress: idioma do utilizador na administração e idioma do site nas páginas públicas. As preferências existentes não são alteradas.
 
 Os ficheiros `.pot`, `.po` e `.mo` estão em [`languages/`](languages/). Consulte as [instruções de tradução](languages/README.md) para atualizar o catálogo.
 

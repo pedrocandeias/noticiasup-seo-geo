@@ -160,6 +160,40 @@
     display:block;
     margin-top:5px;
 }
+.nupsg-editor .nupsg-field-help,.nupsg-app .nupsg-field-help {
+    display:block;
+    max-width:760px;
+    margin-top:6px;
+    line-height:1.55;
+    font-weight:400;
+    overflow-wrap:anywhere;
+}
+.nupsg-field-help a {
+    display:inline-block;
+}
+.nupsg-help {
+    max-width:900px;
+}
+.nupsg-help-index ul {
+    columns:2 260px;
+    margin:24px 0;
+}
+.nupsg-help-index li {
+    break-inside:avoid;
+    margin-bottom:8px;
+}
+.nupsg-help .nupsg-card {
+    scroll-margin-top:60px;
+    overflow-wrap:anywhere;
+}
+.nupsg-help .nupsg-card:target {
+    border-color:#147c78;
+    box-shadow:0 0 0 1px #147c78;
+}
+.nupsg-help p {
+    font-size:14px;
+    line-height:1.7;
+}
 .nupsg-field input,.nupsg-field textarea {
     max-width:760px;
 }

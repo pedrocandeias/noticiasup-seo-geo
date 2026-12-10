@@ -2,10 +2,10 @@
 # Distribuído sob a mesma licença GPL-2.0-or-later do plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Notícias U.Porto SEO + GEO 1.4.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 12:16+0000\n"
-"PO-Revision-Date: 2026-12-10 10:42+0000\n"
+"Project-Id-Version: Notícias U.Porto SEO + GEO 1.5.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 11:53+0000\n"
+"PO-Revision-Date: 2026-12-10 11:53+0000\n"
 "Last-Translator: Notícias U.Porto\n"
 "Language: pt_PT\n"
 "Language-Team: Português (Portugal)\n"
@@ -14,6 +14,19 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
+
+#: includes/help.php:126
+#, python-format
+msgid ""
+"%%title%% is the article title, %%sitename%% the WordPress site title, %%sep%% the separator "
+"below, %%tagline%% the WordPress tagline and %%excerpt%% the article excerpt. This template is "
+"used when an article’s SEO title is blank. Keep the percent signs intact. Keep %%title%% in the "
+"template to include the article title."
+msgstr ""
+"%%title%% é o título do artigo, %%sitename%% o título do site no WordPress, %%sep%% o separador "
+"abaixo, %%tagline%% a descrição breve do WordPress e %%excerpt%% o excerto do artigo. O modelo é "
+"usado quando o título SEO do artigo está em branco. Mantenha os sinais de percentagem. Mantenha "
+"%%title%% no modelo para incluir o título do artigo."
 
 #: includes/geo-analysis.php:207
 #, php-format
@@ -56,7 +69,7 @@ msgid_plural "%d perguntas"
 msgstr[0] "%d pergunta"
 msgstr[1] "%d perguntas"
 
-#: includes/admin.php:58
+#: includes/admin.php:60
 #, php-format, python-format
 msgid ""
 "%s currently owns search titles, metadata, schema and sitemaps. SEO + GEO analysis remains "
@@ -68,15 +81,19 @@ msgstr ""
 "Facebook e X guardados aqui também são aplicados às pré-visualizações sociais do Yoast. Os "
 "restantes plugins de SEO mantêm a sua própria configuração social."
 
-#: includes/admin.php:228
+#: includes/admin.php:230
 msgid "(no title)"
 msgstr "(sem título)"
 
-#: includes/admin.php:221
+#: includes/help.php:189
+msgid "(opens in a new tab)"
+msgstr "(abre num novo separador)"
+
+#: includes/admin.php:223
 msgid "12 editorial checks"
 msgstr "12 verificações editoriais"
 
-#: includes/admin.php:231
+#: includes/admin.php:233
 msgid ""
 "80–100: good · 55–79: needs work · 0–54: priorities to address. These are editorial heuristics, "
 "not ranking predictions."
@@ -92,11 +109,11 @@ msgstr ""
 "A instituição e as pessoas estão nomeadas por extenso — o excerto continua a fazer sentido fora "
 "da página."
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "AI visibility results"
 msgstr "Resultados de visibilidade na IA"
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "AI visibility tracker"
 msgstr "Monitorização da visibilidade na IA"
 
@@ -108,13 +125,35 @@ msgstr ""
 "Acrescente números, percentagens, datas e valores concretos. Uma frase com um dado verificável é "
 "muito mais citável do que uma afirmação genérica."
 
+#: includes/help.php:60
+msgid ""
+"Adapt the description for this network. Blank uses the shared description, then the article "
+"defaults."
+msgstr "Adapte a descrição a esta rede. Em branco, usa a descrição comum e depois os valores do artigo."
+
+#: includes/help.php:55
+msgid "Adapt the title for this network. Blank uses the shared social title, then the SEO title."
+msgstr ""
+"Adapte o título a esta rede. Em branco, usa o título comum para redes sociais e depois o título "
+"SEO."
+
 #: includes/importer.php:147
 msgid "Administrator permission is required."
 msgstr "É necessária permissão de administrador."
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Advanced"
 msgstr "Avançadas"
+
+#: includes/help.php:151
+msgid ""
+"After saving the connection, use Test connection / list projects in the OpenSEO tab and copy the "
+"intended project’s ID here. Use the ID, not its display name. The selected project determines the"
+" research context, including its market and language settings."
+msgstr ""
+"Depois de guardar a ligação, use Testar ligação / listar projetos no separador OpenSEO e copie "
+"para aqui o ID do projeto pretendido. Use o ID, não o nome apresentado. O projeto selecionado "
+"determina o contexto da pesquisa, incluindo as definições de mercado e idioma."
 
 #: includes/analysis.php:42
 msgid "Aim for a descriptive title of about 30–65 characters. Search results may display it differently."
@@ -138,15 +177,27 @@ msgstr "Algumas frases longas de mais. Parta-as: uma ideia por frase sobrevive m
 msgid "Another import request is running. Try resuming shortly."
 msgstr "Está em curso outro pedido de importação. Tente retomar dentro de instantes."
 
-#: includes/admin.php:79
+#: includes/admin.php:81 includes/help.php:29
 msgid "Answer summary"
 msgstr "Resumo da resposta"
 
-#: includes/admin.php:224
+#: includes/help.php:31
+msgid ""
+"Answer the main question directly: who, what, when or where, as relevant. Example: “Applications "
+"for the research grants are open until 30 June. Students can apply through the university "
+"portal.” Confirm every fact against the article. The text appears as “Em resumo” and in article "
+"structured data; leave blank to omit it."
+msgstr ""
+"Responda diretamente à questão principal: quem, o quê, quando ou onde, conforme o caso. Exemplo: "
+"«As candidaturas às bolsas de investigação decorrem até 30 de junho. Os estudantes podem "
+"candidatar-se no portal da universidade.» Confirme cada facto no artigo. O texto aparece em «Em "
+"resumo» e nos dados estruturados do artigo; deixe em branco para o omitir."
+
+#: includes/admin.php:226
 msgid "Article"
 msgstr "Artigo"
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Article health"
 msgstr "Estado dos artigos"
 
@@ -174,7 +225,7 @@ msgstr "Artigo curto — não precisa de listas."
 msgid "Artigo curto — não precisa de subtítulos para ser fragmentado."
 msgstr "Artigo curto — não precisa de subtítulos para ser fragmentado."
 
-#: includes/admin.php:104
+#: includes/admin.php:106
 msgid "Ask crawlers not to follow links on this article"
 msgstr "Pedir aos motores de pesquisa que não sigam as ligações deste artigo"
 
@@ -182,11 +233,23 @@ msgstr "Pedir aos motores de pesquisa que não sigam as ligações deste artigo"
 msgid "Atribuição sem citação"
 msgstr "Atribuição sem citação"
 
-#: includes/admin.php:108
+#: includes/admin.php:110
 msgid "Automatic"
 msgstr "Automático"
 
-#: includes/admin.php:82
+#: includes/help.php:96
+msgid ""
+"Automatic uses NewsArticle for posts and WebPage for pages. Select Article for a general "
+"editorial article, NewsArticle for a news story, or WebPage for a page without an article node. "
+"This describes the content to machines and does not change its visible layout. Structured data "
+"output must be enabled in Settings."
+msgstr ""
+"Automático usa NewsArticle nos artigos e WebPage nas páginas. Selecione Article para um artigo "
+"editorial geral, NewsArticle para uma notícia ou WebPage para uma página sem um elemento de "
+"artigo. Descreve o conteúdo para sistemas automáticos e não altera a apresentação visível. A "
+"emissão de dados estruturados deve estar ativa nas Definições."
+
+#: includes/admin.php:84
 msgid ""
 "Blank network fields use these defaults, then the SEO title, description, featured image and "
 "keywords. Save or update the article to keep your changes."
@@ -207,29 +270,70 @@ msgstr "Bom"
 msgid "Break longer articles into useful H2/H3 sections."
 msgstr "Divida os artigos mais longos em secções úteis com subtítulos H2/H3."
 
-#: includes/admin.php:48
+#: includes/help.php:120
+msgid "Briefly describe the site’s subject and audience."
+msgstr "Descreva brevemente o tema e o público do site."
+
+#: includes/admin.php:50
 msgid "CPC (USD)"
 msgstr "CPC (USD)"
 
-#: includes/admin.php:43
+#: includes/admin.php:45
 msgid "Cached result (up to 5 minutes old)."
 msgstr "Resultado em cache (com até 5 minutos)."
 
-#: includes/admin.php:103 includes/importer.php:188
+#: includes/admin.php:105 includes/help.php:79 includes/importer.php:188
 msgid "Canonical URL"
 msgstr "URL canónico"
 
-#: includes/admin.php:125
+#: includes/help.php:45
+msgid "Choose a common image for social sharing. Blank uses the featured image."
+msgstr "Escolha uma imagem comum para partilhas nas redes sociais. Em branco, usa a imagem destacada."
+
+#: includes/help.php:195
+msgid ""
+"Choose a field to see how to fill it in. This guide opens separately so you can keep your article"
+" or settings open."
+msgstr ""
+"Escolha um campo para saber como o preencher. Este guia abre em separado para poder manter o "
+"artigo ou as definições abertos."
+
+#: includes/admin.php:127
 msgid "Choose image"
 msgstr "Escolher imagem"
 
-#: includes/admin.php:44
+#: includes/admin.php:46
 msgid "Choose social image"
 msgstr "Escolher imagem para redes sociais"
+
+#: includes/help.php:130
+#, python-format
+msgid "Choose the character that replaces %%sep%%, such as – or |."
+msgstr "Escolha o carácter que substitui %%sep%%, como – ou |."
 
 #: includes/analysis.php:45
 msgid "Choose the main phrase that describes the reader’s search intent."
 msgstr "Escolha a expressão principal que descreve a intenção de pesquisa do leitor."
+
+#: includes/help.php:10
+msgid "Choose the main phrase that describes this article."
+msgstr "Escolha a expressão principal que descreve este artigo."
+
+#: includes/help.php:100
+msgid "Choose the network whose publishing details you want to edit."
+msgstr "Escolha a rede cujos dados de publicação pretende editar."
+
+#: includes/help.php:70
+msgid "Choose the video thumbnail. Blank uses the shared social image, then the featured image."
+msgstr ""
+"Escolha a miniatura do vídeo. Em branco, usa a imagem comum para redes sociais e depois a imagem "
+"destacada."
+
+#: includes/help.php:65
+msgid "Choose this network’s image. Blank uses the shared social image, then the featured image."
+msgstr ""
+"Escolha a imagem desta rede. Em branco, usa a imagem comum para redes sociais e depois a imagem "
+"destacada."
 
 #: includes/geo-analysis.php:224
 msgid "Citação sem atribuição"
@@ -239,11 +343,11 @@ msgstr "Citação sem atribuição"
 msgid "Citações atribuídas"
 msgstr "Citações atribuídas"
 
-#: includes/admin.php:125
+#: includes/admin.php:127
 msgid "Clear override"
 msgstr "Repor imagem predefinida"
 
-#: includes/admin.php:204
+#: includes/admin.php:206
 msgid "Clearer stories. Better discovery."
 msgstr "Notícias mais claras. Mais fáceis de encontrar."
 
@@ -255,27 +359,20 @@ msgstr "Com citação atribuída"
 msgid "Com lista ou tabela"
 msgstr "Com lista ou tabela"
 
-#: includes/admin.php:73
-msgid ""
-"Comma-separated topics for article structured data and social publishing defaults. The focus "
-"keyphrase above controls SEO analysis."
-msgstr ""
-"Temas separados por vírgulas, usados nos dados estruturados do artigo e nos valores predefinidos "
-"para publicação nas redes sociais. A frase-chave principal acima orienta a análise SEO."
-
-#: includes/admin.php:86
-msgid ""
-"Comma-separated topics or hashtags for publishing. These are not added as search-engine meta "
-"keywords."
-msgstr ""
-"Temas ou hashtags separados por vírgulas para publicação. Não são adicionados como metapalavras-"
-"chave para os motores de pesquisa."
+#: includes/help.php:125
+#, python-format
+msgid "Combine title variables, for example: %%title%% %%sep%% %%sitename%%."
+msgstr "Combine variáveis de título, por exemplo: %%title%% %%sep%% %%sitename%%."
 
 #: includes/importer.php:165
 msgid "Complete a preview before starting the import."
 msgstr "Conclua uma pré-visualização antes de iniciar a importação."
 
-#: includes/admin.php:169
+#: includes/help.php:170
+msgid "Confirm only if you want to use your OpenSEO / DataForSEO research credits."
+msgstr "Confirme apenas se pretender usar os seus créditos de pesquisa OpenSEO / DataForSEO."
+
+#: includes/admin.php:171
 msgid "Content is too large to analyze."
 msgstr "O conteúdo é demasiado extenso para ser analisado."
 
@@ -291,7 +388,7 @@ msgstr ""
 "Converta uma enumeração do texto (requisitos, datas, passos) numa lista. É o formato mais fácil "
 "de extrair corretamente."
 
-#: includes/admin.php:101
+#: includes/admin.php:103
 msgid "Copy publishing details"
 msgstr "Copiar dados de publicação"
 
@@ -304,6 +401,28 @@ msgstr ""
 "Copie para SEO + GEO os títulos, descrições, frases-chave principais, URL canónicos, opções "
 "explícitas de indexação e seguimento de ligações, campos Open Graph e Twitter/X e tipos de dados "
 "estruturados de artigos compatíveis guardados no Yoast. Funciona com o Yoast ativo ou inativo."
+
+#: includes/help.php:116
+msgid ""
+"Copy the file URL from the WordPress media library, for example https://example.org/wp-"
+"content/uploads/logo.png. Use the publisher’s logo, not an article photograph. It is used in "
+"publisher structured data and as the image for non-article social metadata. Blank omits this "
+"logo."
+msgstr ""
+"Copie o URL do ficheiro na biblioteca multimédia do WordPress, por exemplo https://example.org"
+"/wp-content/uploads/logo.png. Use o logótipo da entidade editora, não uma fotografia de um "
+"artigo. É usado nos dados estruturados da entidade e como imagem nos metadados sociais de páginas"
+" sem artigo. Em branco, omite este logótipo."
+
+#: includes/help.php:150
+msgid "Copy the project ID from your OpenSEO project list."
+msgstr "Copie o ID do projeto a partir da lista de projetos do OpenSEO."
+
+#: includes/help.php:105
+msgid ""
+"Copy these resolved values to publish on the selected network. Edit the fields above to change "
+"them."
+msgstr "Copie estes valores para publicar na rede selecionada. Edite os campos acima para os alterar."
 
 #: includes/importer.php:194
 msgid "Copying Yoast metadata…"
@@ -334,7 +453,7 @@ msgstr "Não foi possível guardar o progresso da importação. Tente retomar."
 msgid "Could not start the preview."
 msgstr "Não foi possível iniciar a pré-visualização."
 
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "Credentials saved"
 msgstr "Credenciais guardadas"
 
@@ -350,7 +469,19 @@ msgstr "Densidade de dados concretos"
 msgid "Densidade de dados concretos suficiente — números e datas são o que os modelos citam textualmente."
 msgstr "Densidade de dados concretos suficiente — números e datas são o que os modelos citam textualmente."
 
-#: includes/admin.php:94
+#: includes/help.php:21
+#, python-format
+msgid ""
+"Describe the article accurately, for example: “U.Porto opens applications for research grants”. "
+"You can use %%title%%, %%sitename%% and %%sep%%. This field changes the search metadata, not the "
+"article heading. The preview is approximate; search engines may display different text."
+msgstr ""
+"Descreva o artigo com rigor, por exemplo: «U.Porto abre candidaturas a bolsas de investigação». "
+"Pode usar %%title%%, %%sitename%% e %%sep%%. Este campo altera os metadados de pesquisa, não o "
+"título visível do artigo. A pré-visualização é aproximada; os motores de pesquisa podem "
+"apresentar outro texto."
+
+#: includes/admin.php:96
 msgid "Description"
 msgstr "Descrição"
 
@@ -358,11 +489,11 @@ msgstr "Descrição"
 msgid "Descriptive URL"
 msgstr "URL descritivo"
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Difficulty"
 msgstr "Dificuldade"
 
-#: includes/admin.php:231
+#: includes/admin.php:233
 msgid "Discovery"
 msgstr "Descoberta de conteúdos"
 
@@ -375,15 +506,51 @@ msgstr ""
 "Divida o texto com subtítulos H2. Para este comprimento, aponte a %d. Cada secção passa a ser um "
 "bloco recuperável."
 
+#: includes/help.php:101
+msgid ""
+"Each network keeps its own title, description, image and keywords. Switching networks does not "
+"save the article; use Save or Update to persist all changes. Blank fields inherit the shared "
+"values. Only Facebook and X control public link metadata; other profiles support manual "
+"publishing."
+msgstr ""
+"Cada rede guarda o seu título, descrição, imagem e palavras-chave. Mudar de rede não guarda o "
+"artigo; use Guardar ou Atualizar para manter todas as alterações. Os campos em branco herdam os "
+"valores comuns. Só o Facebook e o X controlam os metadados públicos de ligação; os outros perfis "
+"apoiam a publicação manual."
+
 #: includes/frontend.php:158
 msgid "Em resumo"
 msgstr "Em resumo"
+
+#: includes/help.php:140
+msgid "Enable the optional index of up to 100 public, indexable articles."
+msgstr "Ative o índice opcional de até 100 artigos públicos e indexáveis."
+
+#: includes/help.php:135
+msgid "Enable to describe the publisher, site and articles in structured data."
+msgstr "Ative para descrever a entidade editora, o site e os artigos em dados estruturados."
+
+#: includes/help.php:155
+msgid "Enter a key for the optional research connection. Blank keeps the saved key."
+msgstr "Introduza uma chave para a ligação opcional de pesquisa. Em branco, mantém a chave guardada."
 
 #: includes/openseo.php:20
 msgid "Enter a seed of 1–200 characters and acknowledge that research uses OpenSEO credits."
 msgstr ""
 "Introduza uma palavra-chave inicial com 1–200 caracteres e confirme que a pesquisa utiliza "
 "créditos do OpenSEO."
+
+#: includes/help.php:145
+msgid "Enter the HTTPS MCP address only if you use the optional OpenSEO research connection."
+msgstr "Introduza o endereço MCP HTTPS apenas se usar a ligação opcional de pesquisa OpenSEO."
+
+#: includes/help.php:110
+msgid "Enter the official name of the organisation publishing the site."
+msgstr "Introduza o nome oficial da entidade responsável pela publicação do site."
+
+#: includes/help.php:165
+msgid "Enter the topic you want to research, for example: university scholarships."
+msgstr "Introduza o tema que pretende pesquisar, por exemplo: bolsas universitárias."
 
 #: includes/geo-analysis.php:456
 msgid "Entidades identificadas"
@@ -413,7 +580,43 @@ msgstr ""
 msgid "Estrutura em secções"
 msgstr "Estrutura em secções"
 
-#: includes/admin.php:104
+#: includes/help.php:121
+#, python-format
+msgid ""
+"Example: “News about research, teaching and university life at U.Porto”. Used as the description "
+"on non-article views and in llms.txt when enabled. Individual articles use their own "
+"descriptions. This does not change the WordPress tagline used by %%tagline%%."
+msgstr ""
+"Exemplo: «Notícias sobre investigação, ensino e vida universitária na U.Porto». É usada como "
+"descrição nas vistas sem artigo e no llms.txt, quando ativo. Os artigos usam as suas próprias "
+"descrições. Não altera a descrição breve do WordPress usada por %%tagline%%."
+
+#: includes/help.php:51
+msgid ""
+"Example: “U.Porto, science, #research”. These are publishing details you can copy to a network, "
+"not search-engine meta keywords. Adapt hashtags to the publication and avoid unrelated terms. "
+"Network-specific keywords take priority over this common list."
+msgstr ""
+"Exemplo: «U.Porto, ciência, #investigação». São dados de publicação que pode copiar para uma "
+"rede, não meta keywords para motores de pesquisa. Adapte as hashtags à publicação e evite termos "
+"sem relação com o conteúdo. As palavras-chave de uma rede específica têm prioridade sobre esta "
+"lista comum."
+
+#: includes/help.php:111
+msgid ""
+"Example: “Universidade do Porto”. This identifies the publisher in structured data. It is "
+"separate from individual article authors and from the WordPress site title. Use a consistent name"
+" rather than a keyword list."
+msgstr ""
+"Exemplo: «Universidade do Porto». Identifica a entidade editora nos dados estruturados. É "
+"distinto dos autores dos artigos e do título do site no WordPress. Use um nome consistente, em "
+"vez de uma lista de palavras-chave."
+
+#: includes/help.php:84
+msgid "Exclude from indexing"
+msgstr "Excluir da indexação"
+
+#: includes/admin.php:106
 msgid "Exclude this article from search indexing and the sitemap"
 msgstr "Excluir este artigo da indexação nos motores de pesquisa e do mapa do site"
 
@@ -430,7 +633,27 @@ msgstr ""
 msgid "Existing fields protected"
 msgstr "Campos existentes protegidos"
 
-#: includes/admin.php:91
+#: includes/help.php:26
+msgid ""
+"Explain what the reader will find, using facts from the article. Example: “Find out who can apply"
+" for the U.Porto research grants and how to submit an application.” Avoid lists of keywords. This"
+" is a suggested search description; the displayed snippet may differ."
+msgstr ""
+"Explique o que o leitor vai encontrar, com factos do artigo. Exemplo: «Saiba quem pode concorrer "
+"às bolsas de investigação da U.Porto e como apresentar a candidatura.» Evite listas de palavras-"
+"chave. É uma proposta de descrição para pesquisa; o excerto apresentado pode ser diferente."
+
+#: includes/help.php:41
+msgid ""
+"Explain why the article is useful to the reader, without adding facts absent from the article. A "
+"description entered for an individual network takes priority. If both are blank, the plugin uses "
+"the meta description, excerpt or article introduction."
+msgstr ""
+"Explique a utilidade do artigo para o leitor, sem acrescentar factos que não constem do texto. "
+"Uma descrição preenchida para uma rede específica tem prioridade. Se ambas estiverem em branco, o"
+" plugin usa a meta descrição, o excerto ou a introdução do artigo."
+
+#: includes/admin.php:93
 msgid ""
 "Facebook controls the shared Open Graph link preview, also read by LinkedIn and other networks. X"
 " has separate card tags. The remaining profiles are publishing details to copy into each network;"
@@ -443,6 +666,17 @@ msgstr ""
 "automaticamente. Os dados do YouTube só se aplicam a um vídeo quando forem introduzidos durante a"
 " publicação."
 
+#: includes/help.php:56
+msgid ""
+"Facebook supplies the shared Open Graph preview, which other networks may also read. X has "
+"separate card metadata. For the other networks, including YouTube video titles, use Copy "
+"publishing details and enter the text when publishing; saving this field does not publish to the "
+"network."
+msgstr ""
+"O Facebook define a pré-visualização Open Graph comum, que outras redes também podem ler. O X tem"
+" metadados próprios. Nas restantes redes, incluindo títulos de vídeos do YouTube, use Copiar "
+"dados de publicação e introduza o texto ao publicar; guardar este campo não publica na rede."
+
 #: includes/geo-analysis.php:278
 msgid "Falta a instituição"
 msgstr "Falta a instituição"
@@ -450,6 +684,10 @@ msgstr "Falta a instituição"
 #: includes/geo-analysis.php:281
 msgid "Falta nome de pessoa"
 msgstr "Falta nome de pessoa"
+
+#: includes/admin.php:8 includes/help.php:195
+msgid "Field guide"
+msgstr "Guia de preenchimento"
 
 #: includes/importer.php:196
 msgid "Fields copied"
@@ -467,7 +705,7 @@ msgstr "Campos a rever"
 msgid "First 20 fields to review (article ID, field and reason)"
 msgstr "Primeiros 20 campos a rever (ID do artigo, campo e motivo)"
 
-#: includes/admin.php:72 includes/analysis.php:45 includes/importer.php:187
+#: includes/admin.php:74 includes/analysis.php:45 includes/help.php:9 includes/importer.php:187
 msgid "Focus keyphrase"
 msgstr "Frase-chave principal"
 
@@ -479,7 +717,7 @@ msgstr "Fontes externas ligadas"
 msgid "Fontes externas ligadas — reforça a verificabilidade que os motores generativos privilegiam."
 msgstr "Fontes externas ligadas — reforça a verificabilidade que os motores generativos privilegiam."
 
-#: includes/admin.php:177 includes/admin.php:193
+#: includes/admin.php:179 includes/admin.php:195
 msgid "Forbidden."
 msgstr "Acesso não autorizado."
 
@@ -502,6 +740,10 @@ msgid ""
 msgstr ""
 "Frases longas e encadeadas. Reduza para uma média de 20 palavras — frases curtas são citadas "
 "inteiras, as longas são truncadas."
+
+#: includes/help.php:195
+msgid "Help topics"
+msgstr "Tópicos de ajuda"
 
 #: includes/geo-analysis.php:227
 msgid ""
@@ -527,7 +769,7 @@ msgstr ""
 "Há uma secção acima de 250 palavras. Parta-a em duas — blocos longos são recuperados truncados e "
 "perdem o contexto."
 
-#: includes/admin.php:281
+#: includes/admin.php:285
 msgid "I understand this research uses my OpenSEO / DataForSEO credits."
 msgstr "Compreendo que esta pesquisa utiliza os meus créditos do OpenSEO / DataForSEO."
 
@@ -535,7 +777,7 @@ msgstr "Compreendo que esta pesquisa utiliza os meus créditos do OpenSEO / Data
 msgid "Identifique as pessoas com nome completo e cargo, em vez de \"o investigador\" ou \"a equipa\"."
 msgstr "Identifique as pessoas com nome completo e cargo, em vez de \"o investigador\" ou \"a equipa\"."
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Image URL"
 msgstr "URL da imagem"
 
@@ -547,7 +789,7 @@ msgstr "Descrições das imagens"
 msgid "Import complete. Yoast data and existing SEO + GEO fields were preserved."
 msgstr "Importação concluída. Os dados do Yoast e os campos SEO + GEO existentes foram preservados."
 
-#: includes/admin.php:205
+#: includes/admin.php:207
 msgid "Import from Yoast"
 msgstr "Importar do Yoast"
 
@@ -571,7 +813,7 @@ msgstr "Inclua a frase-chave de forma natural na descrição."
 msgid "Instituição e pessoas nomeadas"
 msgstr "Instituição e pessoas nomeadas"
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Intent"
 msgstr "Intenção de pesquisa"
 
@@ -583,9 +825,13 @@ msgstr "Ligações internas"
 msgid "Introduce the subject clearly in the first 100 words."
 msgstr "Apresente o tema de forma clara nas primeiras 100 palavras."
 
-#: includes/admin.php:167
+#: includes/admin.php:169
 msgid "Invalid input."
 msgstr "Dados inválidos."
+
+#: includes/help.php:95
+msgid "Keep Automatic unless the content needs a different structured data type."
+msgstr "Mantenha Automático, exceto se o conteúdo precisar de outro tipo de dados estruturados."
 
 #: includes/analysis.php:47
 msgid "Keyphrase in description"
@@ -599,19 +845,19 @@ msgstr "Frase-chave na introdução"
 msgid "Keyphrase in title"
 msgstr "Frase-chave no título"
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Keyword"
 msgstr "Palavra-chave"
 
-#: includes/admin.php:281
+#: includes/admin.php:285
 msgid "Keyword research"
 msgstr "Pesquisa de palavras-chave"
 
-#: includes/admin.php:73
+#: includes/admin.php:75 includes/help.php:14
 msgid "Keywords"
 msgstr "Palavras-chave"
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Keywords / tags"
 msgstr "Palavras-chave / etiquetas"
 
@@ -627,31 +873,26 @@ msgstr ""
 "Lead um pouco longo. Corte para 25–65 palavras — o excerto citado tem de caber inteiro na "
 "resposta gerada."
 
-#: includes/admin.php:74
+#: includes/help.php:189
+msgid "Learn more"
+msgstr "Saber mais"
+
+#: includes/help.php:189
 #, php-format, python-format
-msgid "Leave blank for the title template. Supports %%title%%, %%sitename%% and %%sep%%."
-msgstr "Deixe em branco para usar o modelo de título. Aceita %%title%%, %%sitename%% e %%sep%%."
+msgid "Learn more about %s (opens in a new tab)"
+msgstr "Saber mais sobre %s (abre num novo separador)"
 
-#: includes/admin.php:266
+#: includes/help.php:86
 msgid ""
-"Leave blank to keep the saved key. You can instead define NUPSG_OPENSEO_API_KEY in wp-config.php."
-" Keys are never sent to the browser. Changing the endpoint clears the stored key."
+"Leave unchecked for articles intended to appear in search. Checking this requests noindex and "
+"removes the article from our sitemap and llms.txt. The article remains accessible through its "
+"URL; use WordPress visibility controls for private content. This does not immediately remove an "
+"existing search result."
 msgstr ""
-"Deixe em branco para manter a chave guardada. Em alternativa, pode definir NUPSG_OPENSEO_API_KEY "
-"em wp-config.php. As chaves nunca são enviadas para o navegador. Alterar o endereço do serviço "
-"elimina a chave guardada."
-
-#: includes/admin.php:103
-msgid "Leave blank to use the WordPress canonical URL."
-msgstr "Deixe em branco para usar o URL canónico do WordPress."
-
-#: includes/admin.php:75
-msgid "Leave blank to use the excerpt or article introduction."
-msgstr "Deixe em branco para usar o excerto ou a introdução do artigo."
-
-#: includes/admin.php:85
-msgid "Leave blank to use the featured image."
-msgstr "Deixe em branco para usar a imagem de destaque do artigo."
+"Deixe desmarcado nos artigos que pretende apresentar na pesquisa. Marcar esta opção pede noindex "
+"e retira o artigo do nosso sitemap e do llms.txt. O artigo continua acessível através do URL; use"
+" os controlos de visibilidade do WordPress para conteúdo privado. Esta opção não remove "
+"imediatamente um resultado já existente na pesquisa."
 
 #: includes/geo-analysis.php:253
 msgid ""
@@ -661,13 +902,23 @@ msgstr ""
 "Ligue às fontes originais (estudo, comunicado, página oficial). Sem elas o artigo é uma afirmação"
 " isolada."
 
-#: includes/importer.php:188
+#: includes/help.php:89 includes/importer.php:188
 msgid "Link following"
 msgstr "Seguimento de ligações"
 
 #: includes/analysis.php:51
 msgid "Link to relevant coverage elsewhere on this site."
 msgstr "Inclua ligações para outros artigos relevantes deste site."
+
+#: includes/help.php:16
+msgid ""
+"List topics that actually appear in the article. These feed article structured data and social "
+"publishing defaults. They do not replace the focus keyphrase and are not output as search-engine "
+"meta keywords. Leave blank to omit this topic list."
+msgstr ""
+"Indique temas presentes no artigo. São usados nos dados estruturados do artigo e nos valores "
+"predefinidos para as redes sociais. Não substituem a expressão-chave principal nem são publicados"
+" como meta keywords para motores de pesquisa. Deixe em branco para omitir esta lista de temas."
 
 #: includes/geo-analysis.php:461
 msgid "Listas ou tabelas"
@@ -677,45 +928,53 @@ msgstr "Listas ou tabelas"
 msgid "Listas ou tabelas presentes — formatos que os modelos extraem quase sem perdas."
 msgstr "Listas ou tabelas presentes — formatos que os modelos extraem quase sem perdas."
 
-#: includes/admin.php:268
-msgid ""
-"Lists up to 100 public, indexable articles. This experimental format does not guarantee AI "
-"indexing or citations."
-msgstr ""
-"Lista até 100 artigos públicos e indexáveis. Este formato experimental não garante a indexação "
-"nem a citação por sistemas de IA."
-
-#: includes/admin.php:66
+#: includes/admin.php:68
 msgid "Local editorial checks. Scores are guidance, not measured rankings or AI citations."
 msgstr ""
 "Verificações editoriais locais. As pontuações são orientações, não medições de posicionamento nem"
 " de citações por sistemas de IA."
 
-#: includes/admin.php:220
+#: includes/admin.php:222
 msgid "Managed by this plugin"
 msgstr "Gerido por este plugin"
 
-#: includes/admin.php:75 includes/analysis.php:44 includes/importer.php:187
+#: includes/admin.php:77 includes/analysis.php:44 includes/help.php:24 includes/importer.php:187
 msgid "Meta description"
 msgstr "Metadescrição"
 
-#: includes/admin.php:48
+#: includes/admin.php:50
 msgid "Monthly volume"
 msgstr "Volume mensal"
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Needs attention"
 msgstr "Requer atenção"
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Needs improvement"
 msgstr "A melhorar"
 
-#: includes/admin.php:87
+#: includes/admin.php:89 includes/help.php:99
 msgid "Network"
 msgstr "Rede social"
 
-#: includes/admin.php:230
+#: includes/help.php:59
+msgid "Network description"
+msgstr "Descrição da rede"
+
+#: includes/help.php:64
+msgid "Network image"
+msgstr "Imagem da rede"
+
+#: includes/help.php:74
+msgid "Network keywords / tags"
+msgstr "Palavras-chave / etiquetas da rede"
+
+#: includes/help.php:54
+msgid "Network title"
+msgstr "Título da rede"
+
+#: includes/admin.php:232
 msgid "No articles yet."
 msgstr "Ainda não existem artigos."
 
@@ -723,7 +982,7 @@ msgstr "Ainda não existem artigos."
 msgid "Nomeie a instituição por extenso e as pessoas com nome completo e cargo."
 msgstr "Nomeie a instituição por extenso e as pessoas com nome completo e cargo."
 
-#: includes/admin.php:146
+#: includes/admin.php:148
 msgid "Not analyzed"
 msgstr "Por analisar"
 
@@ -736,6 +995,11 @@ msgstr ""
 "redirecionamentos, categorias principais, regras avançadas para motores de pesquisa e pontuações "
 "do Yoast. O Yoast permanece ativo até ser desativado por si."
 
+#. Plugin Name of the plugin
+#: noticiasup-seo-geo.php:3
+msgid "Notícias U.Porto SEO + GEO"
+msgstr "Notícias U.Porto SEO + GEO"
+
 #: includes/geo-analysis.php:134
 msgid ""
 "O lead responde de forma auto-suficiente. Confirme que faz sentido lido isoladamente, sem o "
@@ -744,15 +1008,15 @@ msgstr ""
 "O lead responde de forma autossuficiente. Confirme que faz sentido lido isoladamente, sem o "
 "título."
 
-#: includes/admin.php:257
+#: includes/admin.php:260 includes/help.php:154
 msgid "OpenSEO API key"
 msgstr "Chave da API do OpenSEO"
 
-#: includes/admin.php:255
+#: includes/admin.php:258 includes/help.php:144
 msgid "OpenSEO MCP endpoint"
 msgstr "Endereço MCP do OpenSEO"
 
-#: includes/admin.php:256
+#: includes/admin.php:259 includes/help.php:149
 msgid "OpenSEO project ID"
 msgstr "ID do projeto OpenSEO"
 
@@ -779,29 +1043,25 @@ msgstr "O OpenSEO devolveu um erro da ferramenta."
 msgid "OpenSEO returned an invalid, incomplete or oversized MCP response."
 msgstr "O OpenSEO devolveu uma resposta MCP inválida, incompleta ou demasiado extensa."
 
-#: includes/admin.php:79
-msgid ""
-"Optional factual summary, shown to readers above the article as “Em resumo” and included in "
-"article structured data. It is not generated automatically."
-msgstr ""
-"Resumo factual opcional, apresentado aos leitores antes do artigo como «Em resumo» e incluído nos"
-" dados estruturados do artigo. Não é gerado automaticamente."
-
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "Optional research"
 msgstr "Pesquisa opcional"
 
-#: includes/admin.php:253
+#: includes/admin.php:256 includes/help.php:134
 msgid "Output structured data (JSON-LD)"
 msgstr "Gerar dados estruturados (JSON-LD)"
 
-#: includes/admin.php:205
+#: includes/admin.php:207
 msgid "Overview"
 msgstr "Visão geral"
 
-#: includes/admin.php:133
+#: includes/admin.php:135
 msgid "Passed"
 msgstr "Verificado"
+
+#: includes/help.php:115
+msgid "Paste the full public URL of the publisher’s logo image."
+msgstr "Cole o URL público completo da imagem do logótipo da entidade editora."
 
 #: includes/importer.php:209
 msgid "Pause"
@@ -811,11 +1071,16 @@ msgstr "Interromper"
 msgid "Paused. You can resume here, even after reloading the page."
 msgstr "Interrompido. Pode retomar aqui, mesmo depois de recarregar a página."
 
-#: includes/admin.php:87
+#. Author of the plugin
+#: noticiasup-seo-geo.php:8
+msgid "Pedro Candeias"
+msgstr "Pedro Candeias"
+
+#: includes/admin.php:89
 msgid "Per-network details"
 msgstr "Dados por rede social"
 
-#: includes/admin.php:221
+#: includes/admin.php:223
 msgid "Portuguese model from noticiasupv3"
 msgstr "Modelo em português do noticiasupv3"
 
@@ -843,23 +1108,27 @@ msgstr "Pré-visualização concluída. Reveja as contagens e inicie a importaç
 msgid "Previewing Yoast data…"
 msgstr "A pré-visualizar dados do Yoast…"
 
-#: includes/admin.php:254
+#: includes/admin.php:257 includes/help.php:139
 msgid "Publish optional llms.txt article index"
 msgstr "Publicar índice opcional de artigos em llms.txt"
 
-#: includes/admin.php:249
+#: includes/admin.php:252 includes/help.php:114
 msgid "Publisher logo URL"
 msgstr "URL do logótipo da entidade editora"
 
-#: includes/admin.php:248
+#: includes/admin.php:251 includes/help.php:109
 msgid "Publisher name"
 msgstr "Nome da entidade editora"
 
-#: includes/admin.php:46
+#: includes/help.php:104
+msgid "Publishing details"
+msgstr "Dados de publicação"
+
+#: includes/admin.php:48
 msgid "Publishing details copied."
 msgstr "Dados de publicação copiados."
 
-#: includes/admin.php:101
+#: includes/admin.php:103
 msgid "Publishing details · includes defaults"
 msgstr "Dados de publicação · inclui valores predefinidos"
 
@@ -887,23 +1156,27 @@ msgstr ""
 "Reformule um subtítulo como pergunta (\"Quem pode candidatar-se?\", \"Quando arranca?\"). Os "
 "motores generativos comparam a pergunta do utilizador com estes subtítulos."
 
-#: includes/admin.php:111
+#: includes/admin.php:113
 msgid "Refresh analysis"
 msgstr "Atualizar análise"
 
-#: includes/admin.php:266
+#: includes/admin.php:271 includes/help.php:159
 msgid "Remove stored key"
 msgstr "Remover chave guardada"
 
-#: includes/admin.php:38
+#: includes/admin.php:40
 msgid "Request failed. Please try again."
 msgstr "O pedido falhou. Tente novamente."
 
-#: includes/admin.php:277
+#: includes/admin.php:281
 msgid "Research behind your stories"
 msgstr "Pesquisa de apoio às suas notícias"
 
-#: includes/admin.php:281
+#: includes/help.php:169
+msgid "Research credit acknowledgement"
+msgstr "Confirmação do uso de créditos de pesquisa"
+
+#: includes/admin.php:285
 msgid "Research keyword"
 msgstr "Pesquisar palavra-chave"
 
@@ -915,11 +1188,11 @@ msgstr "Resposta direta no lead"
 msgid "Resume"
 msgstr "Retomar"
 
-#: includes/admin.php:67
+#: includes/admin.php:69
 msgid "SEO and GEO"
 msgstr "SEO e GEO"
 
-#: includes/admin.php:277
+#: includes/admin.php:281
 msgid ""
 "SEO and GEO analysis work entirely within WordPress, without an OpenSEO instance or API key. This"
 " optional research connector uses a separate hosted or self-hosted OpenSEO instance configured in"
@@ -932,11 +1205,11 @@ msgstr ""
 "clicar num botão. O conteúdo dos artigos nunca é enviado. Aplicam-se as definições de mercado e "
 "idioma do projeto."
 
-#: includes/admin.php:222
+#: includes/admin.php:224
 msgid "SEO and GEO work without this connection"
 msgstr "SEO e GEO funcionam sem esta ligação"
 
-#: includes/admin.php:74 includes/importer.php:187
+#: includes/admin.php:76 includes/help.php:19 includes/importer.php:187
 msgid "SEO title"
 msgstr "Título SEO"
 
@@ -948,19 +1221,19 @@ msgstr "Comprimento do título SEO"
 msgid "Save an OpenSEO API key in Settings first."
 msgstr "Guarde primeiro uma chave da API do OpenSEO nas Definições."
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "Saved keywords"
 msgstr "Palavras-chave guardadas"
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Scan all articles"
 msgstr "Analisar todos os artigos"
 
-#: includes/admin.php:39
+#: includes/admin.php:41
 msgid "Scan complete. Reload to see updated scores."
 msgstr "Análise concluída. Recarregue a página para ver as pontuações atualizadas."
 
-#: includes/admin.php:40
+#: includes/admin.php:42
 msgid "Scan stopped. You can resume it."
 msgstr "Análise interrompida. Pode retomá-la."
 
@@ -968,15 +1241,15 @@ msgstr "Análise interrompida. Pode retomá-la."
 msgid "Schema type has no matching plugin field."
 msgstr "O tipo de dados estruturados não tem um campo correspondente no plugin."
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Search"
 msgstr "Pesquisa"
 
-#: includes/admin.php:246
+#: includes/admin.php:249
 msgid "Search appearance"
 msgstr "Apresentação nos resultados de pesquisa"
 
-#: includes/admin.php:220
+#: includes/admin.php:222
 msgid "Search essentials"
 msgstr "Elementos essenciais de pesquisa"
 
@@ -984,12 +1257,13 @@ msgstr "Elementos essenciais de pesquisa"
 msgid "Search indexing"
 msgstr "Indexação nos motores de pesquisa"
 
-#: includes/admin.php:233
+#: includes/admin.php:235
 msgid "Search indexing is disabled in WordPress Reading settings. llms.txt is also disabled."
 msgstr ""
 "A indexação nos motores de pesquisa está desativada nas definições de Leitura do WordPress. O "
 "ficheiro llms.txt também está desativado."
 
+#. Description of the plugin
 #: noticiasup-seo-geo.php:4
 msgid ""
 "Search metadata, editorial SEO and GEO analysis, structured data and OpenSEO research for "
@@ -998,7 +1272,7 @@ msgstr ""
 "Metadados de pesquisa, análise editorial SEO e GEO, dados estruturados e pesquisa OpenSEO para "
 "Notícias U.Porto."
 
-#: includes/admin.php:76
+#: includes/admin.php:78
 msgid "Search preview · approximate"
 msgstr "Pré-visualização da pesquisa · aproximada"
 
@@ -1010,19 +1284,48 @@ msgstr "Secção muito longa. Divida em blocos de 150–250 palavras, cada um co
 msgid "Secções de tamanho extraível"
 msgstr "Secções de tamanho extraível"
 
-#: includes/admin.php:281
+#: includes/admin.php:285 includes/help.php:164
 msgid "Seed keyword"
 msgstr "Palavra-chave inicial"
+
+#: includes/help.php:66
+msgid ""
+"Select a media-library image or paste a full public image URL. Facebook controls the shared Open "
+"Graph image and X its own card image. Other network images are publishing references; upload the "
+"chosen file when publishing there. Clearing the field does not delete the image."
+msgstr ""
+"Selecione uma imagem da biblioteca multimédia ou cole o URL público completo de uma imagem. O "
+"Facebook define a imagem Open Graph comum e o X a imagem do seu cartão. As imagens das outras "
+"redes são referências para publicação; carregue o ficheiro escolhido ao publicar nessas redes. "
+"Limpar o campo não elimina a imagem."
 
 #: includes/openseo.php:11
 msgid "Select a project ID in Settings first. Test the connection to list projects."
 msgstr "Selecione primeiro um ID de projeto nas Definições. Teste a ligação para listar os projetos."
 
-#: includes/admin.php:47
+#: includes/admin.php:49
 msgid "Select and copy the publishing details below."
 msgstr "Selecione e copie os dados de publicação abaixo."
 
-#: includes/admin.php:125
+#: includes/help.php:160
+msgid "Select and save settings to remove the key stored by this plugin."
+msgstr "Selecione e guarde as definições para remover a chave guardada pelo plugin."
+
+#: includes/help.php:85
+msgid "Select only when this article should be excluded from search indexing and the sitemap."
+msgstr "Selecione apenas quando o artigo deva ser excluído da indexação de pesquisa e do sitemap."
+
+#: includes/help.php:71
+msgid ""
+"Select the image you intend to use as the video thumbnail. This plugin stores its URL as a "
+"publishing reference; you still need to upload the file in YouTube when publishing or editing the"
+" video. Saving this field does not change an existing video."
+msgstr ""
+"Selecione a imagem que pretende usar como miniatura do vídeo. O plugin guarda o URL como "
+"referência para publicação; continua a ser necessário carregar o ficheiro no YouTube ao publicar "
+"ou editar o vídeo. Guardar este campo não altera um vídeo existente."
+
+#: includes/admin.php:127
 msgid "Selected social image"
 msgstr "Imagem selecionada para redes sociais"
 
@@ -1066,51 +1369,71 @@ msgstr "Sem subtítulos. Comece por criar secções e formule pelo menos uma com
 msgid "Sem texto para analisar."
 msgstr "Sem texto para analisar."
 
-#: includes/admin.php:205
+#: includes/help.php:50
+msgid ""
+"Separate common topics or hashtags with commas. Blank uses the article keywords or focus "
+"keyphrase."
+msgstr ""
+"Separe os temas ou hashtags comuns por vírgulas. Em branco, usa as palavras-chave do artigo ou a "
+"expressão-chave principal."
+
+#: includes/help.php:15
+msgid "Separate the article topics with commas, for example: science, Porto, scholarships."
+msgstr "Separe os temas do artigo por vírgulas, por exemplo: ciência, Porto, bolsas."
+
+#: includes/help.php:75
+msgid "Separate this network’s topics or tags with commas. Blank uses the common keywords."
+msgstr "Separe os temas ou etiquetas desta rede por vírgulas. Em branco, usa as palavras-chave comuns."
+
+#: includes/help.php:35
+msgid "Set a common title for social sharing. Blank uses the SEO title."
+msgstr "Defina um título comum para partilhas nas redes sociais. Em branco, usa o título SEO."
+
+#: includes/admin.php:207
 msgid "Settings"
 msgstr "Definições"
 
-#: includes/admin.php:82
+#: includes/admin.php:84
 msgid "Shared defaults"
 msgstr "Valores predefinidos comuns"
 
-#: includes/admin.php:250
+#: includes/admin.php:253 includes/help.php:119
 msgid "Site description"
 msgstr "Descrição do site"
 
-#: includes/admin.php:68
+#: includes/admin.php:70
 msgid "Social"
 msgstr "Redes sociais"
 
-#: includes/admin.php:84 includes/importer.php:189
+#: includes/admin.php:86 includes/help.php:39 includes/importer.php:189
 msgid "Social description"
 msgstr "Descrição para redes sociais"
 
-#: includes/admin.php:85 includes/importer.php:189
+#: includes/admin.php:87 includes/help.php:44 includes/importer.php:189
 msgid "Social image URL"
 msgstr "URL da imagem para redes sociais"
 
-#: includes/admin.php:86
+#: includes/admin.php:88 includes/help.php:49
 msgid "Social keywords"
 msgstr "Palavras-chave para redes sociais"
 
-#: includes/admin.php:83 includes/importer.php:189
+#: includes/admin.php:85 includes/help.php:34 includes/importer.php:189
 msgid "Social title"
 msgstr "Título para redes sociais"
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Status"
 msgstr "Estado"
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid "Stop scan"
 msgstr "Interromper análise"
 
-#: includes/admin.php:107 includes/importer.php:191
+#: includes/admin.php:109 includes/help.php:94 includes/importer.php:191
 msgid "Structured data type"
 msgstr "Tipo de dados estruturados"
 
-#: includes/admin.php:236
+#: includes/admin.php:239
 msgid ""
 "Submit this sitemap index URL in Google Search Console. It updates automatically when content "
 "changes."
@@ -1121,6 +1444,10 @@ msgstr ""
 #: includes/geo-analysis.php:431
 msgid "Subtítulos em forma de pergunta"
 msgstr "Subtítulos em forma de pergunta"
+
+#: includes/help.php:25
+msgid "Summarise the article in a short sentence or two. Blank uses the excerpt or introduction."
+msgstr "Resuma o artigo numa ou duas frases curtas. Em branco, usa o excerto ou a introdução."
 
 #: includes/importer.php:208
 msgid ""
@@ -1148,7 +1475,7 @@ msgstr ""
 msgid "Templates resolved to text"
 msgstr "Modelos convertidos em texto"
 
-#: includes/admin.php:278
+#: includes/admin.php:282
 msgid "Test connection / list projects"
 msgstr "Testar ligação / listar projetos"
 
@@ -1156,7 +1483,7 @@ msgstr "Testar ligação / listar projetos"
 msgid "Texto alternativo nas imagens"
 msgstr "Texto alternativo nas imagens"
 
-#: includes/admin.php:80
+#: includes/admin.php:82
 msgid ""
 "The 12 GEO checks use the article text, title and excerpt, following noticiasupv3’s Portuguese "
 "editorial model."
@@ -1164,7 +1491,7 @@ msgstr ""
 "As 12 verificações GEO usam o texto, o título e o excerto do artigo, seguindo o modelo editorial "
 "em português do noticiasupv3."
 
-#: includes/admin.php:224
+#: includes/admin.php:226
 msgid ""
 "The 25 most recently updated articles. Scores refresh when articles are saved. Scan to score "
 "older content; this runs locally in batches of 20."
@@ -1172,23 +1499,74 @@ msgstr ""
 "Os 25 artigos atualizados mais recentemente. As pontuações são atualizadas ao guardar os artigos."
 " Execute a análise para avaliar conteúdos mais antigos; o processamento é local, em lotes de 20."
 
+#: includes/help.php:195
+msgid ""
+"The examples are illustrative: replace names, dates and facts with those of your article. Save or"
+" update your article after editing. When another SEO plugin is active, it may retain control of "
+"the public metadata."
+msgstr ""
+"Os exemplos são ilustrativos: substitua os nomes, datas e factos pelos do seu artigo. Guarde ou "
+"atualize o artigo após a edição. Quando outro plugin SEO está ativo, pode manter o controlo dos "
+"metadados públicos."
+
 #: includes/importer.php:163
 msgid "The import changed in another tab. Reload this page."
 msgstr "A importação foi alterada noutro separador. Recarregue esta página."
 
-#: includes/admin.php:94
+#: includes/help.php:136
+msgid ""
+"The plugin adds machine-readable JSON-LD using the saved article and publisher details. The per-"
+"article structured data type controls the article node. It does not change the visible article. "
+"When a recognised SEO plugin is active, that plugin retains ownership of structured data."
+msgstr ""
+"O plugin acrescenta JSON-LD legível por sistemas automáticos com os dados guardados do artigo e "
+"da entidade editora. O tipo de dados estruturados de cada artigo controla o elemento de artigo. "
+"Não altera o artigo visível. Quando outro plugin SEO reconhecido está ativo, esse plugin mantém a"
+" gestão dos dados estruturados."
+
+#: includes/help.php:91
+msgid ""
+"This applies a page-level instruction asking crawlers not to follow the article’s links. It does "
+"not stop visitors from clicking links and does not exclude the article from the sitemap. If only "
+"one link needs a specific relationship, edit that link in the article instead."
+msgstr ""
+"Aplica uma instrução ao nível da página para pedir aos rastreadores que não sigam as ligações do "
+"artigo. Não impede os visitantes de clicar nas ligações nem exclui o artigo do sitemap. Se apenas"
+" uma ligação precisar de uma relação específica, edite essa ligação no artigo."
+
+#: includes/help.php:171
+msgid ""
+"This checkbox enables a research request that can consume credits. Checking it alone does not "
+"start a request; use Research keyword to proceed. It is unrelated to the free local SEO and GEO "
+"analysis in the article editor."
+msgstr ""
+"Esta opção permite um pedido de pesquisa que pode consumir créditos. Marcá-la, por si só, não "
+"inicia um pedido; use Pesquisar palavra-chave para avançar. É independente da análise SEO e GEO "
+"local e gratuita no editor de artigos."
+
+#: includes/help.php:106
+msgid ""
+"This read-only preview includes network values and any shared or article defaults used for blank "
+"fields. Copy publishing details copies text and the image URL, not the image file. It does not "
+"post to the network or upload a YouTube video."
+msgstr ""
+"Esta pré-visualização só de leitura inclui os valores da rede e os valores comuns ou do artigo "
+"usados nos campos em branco. Copiar dados de publicação copia texto e o URL da imagem, não o "
+"ficheiro da imagem. Não publica na rede nem carrega um vídeo no YouTube."
+
+#: includes/admin.php:96
 msgid "Thumbnail URL"
 msgstr "URL da miniatura"
 
-#: includes/admin.php:94
+#: includes/admin.php:96
 msgid "Title"
 msgstr "Título"
 
-#: includes/admin.php:252
+#: includes/admin.php:255 includes/help.php:129
 msgid "Title separator"
 msgstr "Separador do título"
 
-#: includes/admin.php:251
+#: includes/admin.php:254 includes/help.php:124
 msgid "Title template"
 msgstr "Modelo de título"
 
@@ -1224,21 +1602,118 @@ msgstr "Ação de importação desconhecida."
 msgid "Unsupported OpenSEO operation."
 msgstr "Operação do OpenSEO não suportada."
 
+#: includes/help.php:46
+msgid ""
+"Use Choose image to select a media-library image, or paste its full public URL. Priority is: "
+"network image, shared social image, then featured image. This field does not replace the featured"
+" image of the article. Clearing it restores the fallback; it does not delete the media file."
+msgstr ""
+"Use Escolher imagem para selecionar uma imagem da biblioteca multimédia ou cole o seu URL público"
+" completo. A prioridade é: imagem da rede, imagem comum para redes sociais e, por fim, imagem "
+"destacada. Este campo não substitui a imagem destacada do artigo. Limpá-lo repõe o valor de "
+"recurso; não elimina o ficheiro multimédia."
+
+#: includes/help.php:81
+msgid ""
+"Use a complete URL, such as https://example.org/original-article/, when this article duplicates "
+"content whose preferred version is elsewhere. Blank uses the article’s own URL. An alternative "
+"canonical excludes this article from our sitemap. It does not redirect visitors or hide the "
+"article."
+msgstr ""
+"Use um URL completo, como https://example.org/artigo-original/, quando este artigo duplica "
+"conteúdo cuja versão preferida está noutro endereço. Em branco, usa o URL do próprio artigo. Um "
+"canónico alternativo exclui este artigo do nosso sitemap. Não redireciona os visitantes nem "
+"oculta o artigo."
+
 #: includes/analysis.php:49
 msgid "Use a concise slug describing the subject. Changing a published URL requires a redirect."
 msgstr "Use um slug curto que descreva o tema. Alterar um URL já publicado exige um redirecionamento."
+
+#: includes/help.php:166
+msgid ""
+"Use a short phrase that describes the research topic. The optional OpenSEO service uses this seed"
+" and the configured project to research related keywords. Clicking Research keyword sends this "
+"phrase, not the article body, to the configured service."
+msgstr ""
+"Use uma expressão curta que descreva o tema da pesquisa. O serviço opcional OpenSEO usa esta "
+"expressão e o projeto configurado para pesquisar palavras-chave relacionadas. Clicar em Pesquisar"
+" palavra-chave envia esta expressão, não o corpo do artigo, para o serviço configurado."
+
+#: includes/help.php:11
+msgid ""
+"Use a specific phrase a reader might search for, such as “U.Porto research grants”. It guides the"
+" local SEO checks; it is not published as a meta keywords tag. If left blank, the keyphrase "
+"checks will flag missing information."
+msgstr ""
+"Use uma expressão específica que um leitor possa pesquisar, como «bolsas de investigação "
+"U.Porto». Orienta as verificações SEO locais; não é publicada numa etiqueta meta keywords. Se "
+"ficar em branco, as verificações da expressão-chave assinalam a informação em falta."
 
 #: includes/settings.php:51
 msgid "Use an HTTPS MCP endpoint without credentials, query parameters or fragments."
 msgstr "Use um endereço MCP HTTPS sem credenciais, parâmetros de consulta ou fragmentos."
 
+#: includes/help.php:76
+msgid ""
+"Use terms relevant to the specific publication. Example: “university, research, Porto”. This list"
+" is included in Copy publishing details; it is not sent to a network automatically. For YouTube, "
+"enter the relevant terms as video tags when publishing. If common keywords are also blank, "
+"article keywords or the focus keyphrase are used."
+msgstr ""
+"Use termos relevantes para a publicação específica. Exemplo: «universidade, investigação, Porto»."
+" A lista é incluída em Copiar dados de publicação; não é enviada automaticamente para uma rede. "
+"No YouTube, introduza os termos relevantes como etiquetas do vídeo ao publicar. Se as palavras-"
+"chave comuns também estiverem em branco, são usadas as palavras-chave do artigo ou a expressão-"
+"chave principal."
+
+#: includes/help.php:146
+msgid ""
+"Use the MCP endpoint supplied by your hosted or self-hosted OpenSEO instance. Do not include a "
+"key in the URL. Changing this address clears the stored key. Local SEO, GEO and sitemaps work "
+"without this connection; you do not need an OpenSEO instance for those features."
+msgstr ""
+"Use o endpoint MCP fornecido pela sua instância OpenSEO, alojada ou no seu próprio servidor. Não "
+"inclua uma chave no URL. Alterar este endereço elimina a chave guardada. O SEO local, o GEO e os "
+"sitemaps funcionam sem esta ligação; não precisa de uma instância OpenSEO para essas "
+"funcionalidades."
+
+#: includes/help.php:156
+msgid ""
+"Use the credential issued by your OpenSEO instance. The saved value is not displayed in this "
+"form. You can instead configure NUPSG_OPENSEO_API_KEY in wp-config.php. Changing the endpoint "
+"clears the stored key. Local analysis and sitemaps need no API key."
+msgstr ""
+"Use a credencial emitida pela sua instância OpenSEO. O valor guardado não é apresentado neste "
+"formulário. Em alternativa, pode configurar NUPSG_OPENSEO_API_KEY no wp-config.php. Alterar o "
+"endpoint elimina a chave guardada. A análise local e os sitemaps não precisam de chave API."
+
 #: includes/analysis.php:46
 msgid "Use the keyphrase naturally in the SEO title."
 msgstr "Use a frase-chave de forma natural no título SEO."
 
-#: includes/admin.php:45
+#: includes/help.php:61
+msgid ""
+"Use the tone and detail appropriate to the publication. Facebook and X affect their link preview "
+"metadata. Descriptions for other networks are saved for manual publishing. For YouTube, copy the "
+"description to the video when uploading or editing it."
+msgstr ""
+"Use o tom e o detalhe adequados à publicação. O Facebook e o X alteram os metadados das "
+"respetivas pré-visualizações de ligação. As descrições das restantes redes ficam guardadas para "
+"publicação manual. No YouTube, copie a descrição para o vídeo ao carregá-lo ou editá-lo."
+
+#: includes/admin.php:47
 msgid "Use this image"
 msgstr "Usar esta imagem"
+
+#: includes/help.php:161
+msgid ""
+"Use this to disconnect the stored credential. Leaving it unchecked preserves the existing key "
+"when the key field is blank. This does not remove a key defined through NUPSG_OPENSEO_API_KEY in "
+"wp-config.php; that configuration must be edited separately."
+msgstr ""
+"Use esta opção para remover a credencial guardada. Deixá-la desmarcada mantém a chave existente "
+"quando o campo da chave está em branco. Não remove uma chave definida através de "
+"NUPSG_OPENSEO_API_KEY no wp-config.php; essa configuração tem de ser editada separadamente."
 
 #: includes/importer.php:199
 msgid "Uses a Yoast post-type indexing default; review site settings."
@@ -1246,11 +1721,19 @@ msgstr ""
 "Usa a opção de indexação predefinida do Yoast para este tipo de conteúdo; reveja as definições do"
 " site."
 
+#: includes/help.php:80
+msgid "Usually leave blank. Fill only to identify another preferred URL for this content."
+msgstr "Normalmente, deixe em branco. Preencha apenas para indicar outro URL preferido para este conteúdo."
+
+#: includes/help.php:90
+msgid "Usually leave unchecked. Select to request nofollow for links on this article."
+msgstr "Normalmente, deixe desmarcado. Selecione para pedir nofollow nas ligações deste artigo."
+
 #: includes/importer.php:202
 msgid "Value is invalid or empty after sanitization."
 msgstr "O valor é inválido ou ficou vazio após a validação."
 
-#: includes/admin.php:236
+#: includes/admin.php:238
 msgid "View XML sitemap"
 msgstr "Ver mapa XML do site"
 
@@ -1258,13 +1741,59 @@ msgstr "Ver mapa XML do site"
 msgid "Vários subtítulos em forma de pergunta — é assim que casam com o que o leitor escreve no motor."
 msgstr "Vários subtítulos em forma de pergunta — é assim que casam com o que o leitor escreve no motor."
 
-#: includes/admin.php:37
+#: includes/help.php:141
+msgid ""
+"When enabled, /llms.txt lists recent article links and short descriptions. It excludes private, "
+"password-protected and noindex articles, and is disabled when WordPress search visibility is off."
+" This experimental format does not guarantee AI indexing or citations. It is separate from the "
+"XML sitemap."
+msgstr ""
+"Quando ativo, /llms.txt apresenta ligações e descrições curtas de artigos recentes. Exclui "
+"artigos privados, protegidos por palavra-passe e com noindex, e fica desativado quando a "
+"visibilidade de pesquisa do WordPress está desligada. Este formato experimental não garante "
+"indexação ou citações por IA. É independente do sitemap XML."
+
+#: includes/help.php:131
+#, python-format
+msgid ""
+"With the standard template, “–” produces “Article title – Site name”. The separator only appears "
+"where %%sep%% is used. Leave blank to remove the separator character from those titles."
+msgstr ""
+"Com o modelo predefinido, «–» produz «Título do artigo – Nome do site». O separador só aparece "
+"onde for usada a variável %%sep%%. Deixe em branco para remover o carácter separador desses "
+"títulos."
+
+#: includes/admin.php:39
 msgid "Working…"
 msgstr "A processar…"
+
+#: includes/help.php:20
+msgid "Write a clear search title, or leave blank to use the title template."
+msgstr "Escreva um título claro para a pesquisa ou deixe em branco para usar o modelo de título."
+
+#: includes/help.php:40
+msgid "Write a common sharing description. Blank uses the article meta description or excerpt."
+msgstr ""
+"Escreva uma descrição comum para partilhas. Em branco, usa a meta descrição do artigo ou o "
+"excerto."
+
+#: includes/help.php:30
+msgid "Write a factual summary that can be understood on its own. It will be visible above the article."
+msgstr "Escreva um resumo factual que se compreenda por si só. Ficará visível acima do artigo."
 
 #: includes/analysis.php:44
 msgid "Write a useful summary of about 100–160 characters."
 msgstr "Escreva um resumo útil com cerca de 100–160 caracteres."
+
+#: includes/help.php:36
+msgid ""
+"Write the title you want to reuse across networks, for example: “New research opportunities at "
+"U.Porto”. A title entered for an individual network takes priority. Save or update the article to"
+" keep your changes."
+msgstr ""
+"Escreva o título que pretende reutilizar nas várias redes, por exemplo: «Novas oportunidades de "
+"investigação na U.Porto». Um título preenchido para uma rede específica tem prioridade. Guarde ou"
+" atualize o artigo para manter as alterações."
 
 #: includes/importer.php:190
 msgid "X description"
@@ -1278,17 +1807,26 @@ msgstr "Imagem para o X"
 msgid "X title"
 msgstr "Título para o X"
 
-#: includes/admin.php:164
+#: includes/admin.php:166
 msgid "You cannot edit this article."
 msgstr "Não tem permissão para editar este artigo."
 
-#: includes/admin.php:42
+#: includes/help.php:69
+msgid "YouTube thumbnail"
+msgstr "Miniatura do YouTube"
+
+#: includes/admin.php:44
 msgid "article processed"
 msgstr "artigo processado"
 
-#: includes/admin.php:41
+#: includes/admin.php:43
 msgid "articles processed"
 msgstr "artigos processados"
+
+#. Author URI of the plugin
+#: noticiasup-seo-geo.php:9
+msgid "https://pedrocandeias.net"
+msgstr "https://pedrocandeias.net"
 
 #: includes/geo-analysis.php:191
 #, php-format, python-format
@@ -1305,6 +1843,6 @@ msgstr "média de %1$d palavras, %2$d frase(s) acima de 40"
 msgid "título %1$d car., resumo %2$d car."
 msgstr "título %1$d car., resumo %2$d car."
 
-#: includes/admin.php:131
+#: includes/admin.php:133
 msgid "words"
 msgstr "palavras"
